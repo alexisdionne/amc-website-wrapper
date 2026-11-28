@@ -1880,7 +1880,7 @@
       "lon": -74.64
     },
     "costs": [
-      5
+      40
     ],
     "difficulty": 4,
     "difficultyLabel": "4 - Moderate",
@@ -4235,7 +4235,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-19",
     "startTime": "7:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7479,7 +7479,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-05",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7710,8 +7710,8 @@
     "name": "SEM Winter Hike & Learn #2",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "not-yet",
-    "registrationOpenDate": "2026-11-26",
+    "registration": "open",
+    "registrationOpenDate": "2026-11-28",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-19",
@@ -7745,8 +7745,8 @@
     "name": "SEM Winter Hike & Learn #3",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-20",
-    "registration": "not-yet",
-    "registrationOpenDate": "2026-11-26",
+    "registration": "open",
+    "registrationOpenDate": "2026-11-28",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-22",
@@ -9417,7 +9417,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-03",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15984,7 +15984,7 @@
     "name": "Turkey Day Trot & Talk: South Mountain Reservation (NJ) #OptOutside (Vigorous)",
     "program": "Volunteer Led",
     "registerByDate": "2026-11-28",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-22",
     "registrationType": "Registration",
     "startDate": "2026-11-28",
@@ -18945,5 +18945,36 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NMqT2AW"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.13,
+      "lon": -75.61
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-12",
+    "id": "a5UVX000001NMs52AG",
+    "leaders": [
+      "Sharon Yates"
+    ],
+    "location": {
+      "city": "Chester Springs",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "4 mile Bryn Coed Preserve Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-12",
+    "startTime": "10:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NMs52AG"
   }
 ]
