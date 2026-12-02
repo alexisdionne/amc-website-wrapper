@@ -1152,33 +1152,6 @@
     "url": "/s/oc-activity/a5UVX0000016iyf2AA"
   },
   {
-    "chapterId": "0015000001Sg061AAB",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-01",
-    "id": "a5UVX0000016omL2AQ",
-    "keywords": "Climbing, Mountaineering, AMC 150, BCMC, Trad Climbing, Ice Climbing, Mixed Climbing, Drytooling, Social, Anniversary",
-    "leaders": [
-      "Seda Salar"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "[BCMC] Boston Chapter Climbing Community 150 Routes for AMC 150th Anniversary - Virtual-please submit your climbs",
-    "program": "AMC 150",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Climbing & Mountaineering",
-    "startDate": "2026-01-01",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Top Rope Rock",
-    "timeZone": "US EST",
-    "type": "Climbing & Mountaineering",
-    "url": "/s/oc-activity/a5UVX0000016omL2AQ"
-  },
-  {
     "audience": "Adults",
     "chapterId": "0015000001TGzFBAA1",
     "costs": [],
@@ -2813,38 +2786,6 @@
   {
     "chapterId": "0015000001Sg05xAAB",
     "coords": {
-      "lat": 43.32,
-      "lon": -73.1
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001Gp2n2AC",
-    "leaders": [
-      "James Pelletier"
-    ],
-    "location": {
-      "city": "Monterey",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Wildlife Transect-Beartown SF, Wilcox North Area",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Conservation",
-    "startDate": "2026-12-01",
-    "startTime": "9:00 AM",
-    "status": "Full",
-    "subType": "Conservation",
-    "timeZone": "US EST",
-    "type": "Conservation",
-    "url": "/s/oc-activity/a5UVX000001Gp2n2AC"
-  },
-  {
-    "chapterId": "0015000001Sg05xAAB",
-    "coords": {
       "lat": 42.14,
       "lon": -73.35
     },
@@ -3545,40 +3486,6 @@
     "url": "/s/oc-activity/a5UVX000001IY4H2AW"
   },
   {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 42.24,
-      "lon": -71.1
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001IYAj2AO",
-    "leaders": [
-      "Janet Harris"
-    ],
-    "location": {
-      "city": "Milton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Fall Tuesday Morning Blue Hills Conditioning Hike Series #11",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-11-30",
-    "registration": "closed",
-    "registrationOpenDate": "2026-11-10",
-    "registrationType": "Application",
-    "startDate": "2026-12-01",
-    "startTime": "9:45 AM",
-    "status": "Waitlist",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001IYAj2AO"
-  },
-  {
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 42.21,
@@ -3815,42 +3722,6 @@
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 42.22,
-      "lon": -71.04
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001JVdp2AG",
-    "keywords": "hike; Tuesday; Blue Hills",
-    "leaders": [
-      "Ken Cohen"
-    ],
-    "location": {
-      "city": "Braintree",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "THE PROGRESSIVE HIKING SERIES - HIKE #11",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-11-29",
-    "registration": "closed",
-    "registrationOpenDate": "2026-11-17",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-01",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001JVdp2AG"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 42.22,
       "lon": -71.12
     },
     "costs": [],
@@ -3910,7 +3781,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-08",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4489,38 +4360,6 @@
     "url": "/s/oc-activity/a5UVX000001KLUL2A4"
   },
   {
-    "chapterId": "0015000001Sg069AAB",
-    "coords": {
-      "lat": 42.26,
-      "lon": -71.8
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001KPo52AG",
-    "keywords": "book, worcester",
-    "leaders": [
-      "Laura Reynolds"
-    ],
-    "location": {
-      "city": "Worcester",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Worcester December Book Club: A Walk in the Park: The True Story of a Spectacular Misadventure in the Grand Canyon by Kevin Fedarko",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-01",
-    "startTime": "6:30 PM",
-    "status": "Published",
-    "subType": "Local Socials",
-    "timeZone": "US EST",
-    "type": "Social",
-    "url": "/s/oc-activity/a5UVX000001KPo52AG"
-  },
-  {
     "chapterId": "0015000001Sg061AAB",
     "costs": [],
     "difficulty": 2,
@@ -4766,7 +4605,7 @@
     "secondaryType": "Climbing & Mountaineering",
     "startDate": "2026-12-10",
     "startTime": "7:00 PM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Backcountry",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -4843,33 +4682,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001KwqT2AS"
-  },
-  {
-    "chapterId": "0015000001Sg060AAB",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001L5Qj2AK",
-    "leaders": [
-      "Katherine Canny"
-    ],
-    "location": {
-      "city": "Portsmouth",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Gym Night @ Salt Pump Portsmouth",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-01",
-    "startTime": "6:30 PM",
-    "status": "Published",
-    "subType": "Gym",
-    "timeZone": "US EST",
-    "type": "Climbing & Mountaineering",
-    "url": "/s/oc-activity/a5UVX000001L5Qj2AK"
   },
   {
     "chapterId": "0015000001Sg060AAB",
@@ -5119,7 +4931,7 @@
     "name": "Explore Your Inner Winter Hiker: Wachusett Mountain Gear Shakedown - Group A",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-01",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-14",
     "registrationType": "Application",
     "secondaryType": "Snowshoeing",
@@ -5153,7 +4965,7 @@
     "secondaryType": "Climbing & Mountaineering",
     "startDate": "2026-12-12",
     "startTime": "8:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Traditional Rock",
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
@@ -5392,7 +5204,7 @@
     "secondaryType": "Climbing & Mountaineering",
     "startDate": "2026-12-04",
     "startTime": "7:30 PM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Local Socials",
     "timeZone": "US EST",
     "type": "Social",
@@ -5424,7 +5236,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Skiing;Snowshoeing;Social",
     "startDate": "2027-01-29",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6637,7 +6449,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-08",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6837,7 +6649,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-06",
     "startTime": "9:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Backcountry",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -6930,7 +6742,7 @@
     "secondaryType": "Climbing & Mountaineering",
     "startDate": "2027-01-08",
     "startTime": "5:45 PM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Ice",
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
@@ -6968,41 +6780,6 @@
     "timeZone": "US EST",
     "type": "Backpacking",
     "url": "/s/oc-activity/a5UVX000001M7Ld2AK"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 42.21,
-      "lon": -71.09
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001M7NF2A0",
-    "leaders": [
-      "Annemarie McKee"
-    ],
-    "location": {
-      "city": "Milton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Fall Tuesday Morning Blue Hills Hike Series #11",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-11-29",
-    "registration": "closed",
-    "registrationOpenDate": "2026-11-03",
-    "registrationType": "Application",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-01",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001M7NF2A0"
   },
   {
     "chapterId": "0015000001TGzFBAA1",
@@ -7229,7 +7006,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-05",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7536,7 +7313,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-16",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7855,6 +7632,40 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001MI5l2AG"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.22,
+      "lon": -71.06
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-12",
+    "id": "a5UVX000001MIQj2AO",
+    "keywords": "hiking",
+    "leaders": [
+      "Zoe Rath"
+    ],
+    "location": {
+      "city": "Quincy",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Blue hills Skyline End to End",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-12",
+    "startTime": "7:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001MIQj2AO"
   },
   {
     "chapterId": "0015000001Sg06DAAR",
@@ -8893,13 +8704,13 @@
     "name": "Thursday Morning Hike at Borderland State Park Hike",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-01",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-19",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-03",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -8940,6 +8751,40 @@
     "audience": "Adults",
     "chapterId": "0015000001Sg061AAB",
     "coords": {
+      "lat": 43.95,
+      "lon": -71.51
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-30",
+    "id": "a5UVX000001MbA12AK",
+    "leaders": [
+      "Peter Monnes"
+    ],
+    "location": {
+      "city": "Waterville Valley",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Winter Hike of Mt. Tecumseh",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-26",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-26",
+    "registrationType": "Application",
+    "startDate": "2027-01-30",
+    "startTime": "8:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001MbA12AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
       "lat": 43.99,
       "lon": -71.3
     },
@@ -8971,6 +8816,40 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001MbBd2AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.44
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-16",
+    "id": "a5UVX000001Mc7h2AC",
+    "leaders": [
+      "Robert Mackin"
+    ],
+    "location": {
+      "city": "Carroll",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Winter Hike of Mt. Pierce",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-12",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-12",
+    "registrationType": "Application",
+    "startDate": "2027-01-16",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Mc7h2AC"
   },
   {
     "chapterId": "0015000001Sg060AAB",
@@ -9392,38 +9271,6 @@
   },
   {
     "audience": "Adults",
-    "chapterId": "0015000001Sg05xAAB",
-    "coords": {
-      "lat": 42.38,
-      "lon": -72.49
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001MmVF2A0",
-    "leaders": [
-      "Joyce Samet"
-    ],
-    "location": {
-      "city": "Amherst",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Robert Frost Trail Series Sections 4 to 6 (Warren Wright Rd, Belchertown to Pelham Rd, Amherst)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-01",
-    "startTime": "9:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001MmVF2A0"
-  },
-  {
-    "audience": "Adults",
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 44,
@@ -9450,7 +9297,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-05",
     "startTime": "8:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -9613,7 +9460,7 @@
     "registrationType": "Show & Go",
     "startDate": "2026-12-17",
     "startTime": "9:45 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -9673,12 +9520,12 @@
     "name": "Early Winter Hike To Cannon Mountain",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-20",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-01",
     "registrationType": "Application",
     "startDate": "2026-12-28",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -9787,39 +9634,6 @@
     "audience": "Adults",
     "chapterId": "0015000001Sg05zAAB",
     "coords": {
-      "lat": 41.58,
-      "lon": -72.98
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001MyOL2A0",
-    "leaders": [
-      "Joanna Miller"
-    ],
-    "location": {
-      "city": "Wolcott",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "Easy Hike around Scoville Reservoir, Wolcott",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-01",
-    "startTime": "9:15 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001MyOL2A0"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
       "lat": 41.71,
       "lon": -73
     },
@@ -9842,7 +9656,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-08",
     "startTime": "9:15 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10007,7 +9821,7 @@
     "name": "Wilderness First Aid",
     "program": "Volunteer Led",
     "registerByDate": "2027-03-22",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-01",
     "registrationType": "Application",
     "startDate": "2027-03-27",
@@ -10807,7 +10621,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-12",
     "startTime": "4:45 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10939,6 +10753,42 @@
     "url": "/s/oc-activity/a5UVX000001N9jZ2AS"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.03,
+      "lon": -71.52
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2027-02-14",
+    "id": "a5UVX000001N9mn2AC",
+    "keywords": "Hiking",
+    "leaders": [
+      "Keith Watling"
+    ],
+    "location": {
+      "city": "Lincoln",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Two Peaks, One Heart: the Osceolas on Valentine’s Day",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-12",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-07",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-02-14",
+    "startTime": "7:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001N9mn2AC"
+  },
+  {
     "chapterId": "001VX00000utYFKYA2",
     "coords": {
       "lat": 44.22,
@@ -11030,7 +10880,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-04",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11857,37 +11707,6 @@
     "url": "/s/oc-activity/a5UVX000001NBIL2A4"
   },
   {
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.44,
-      "lon": -71.18
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NBJx2AO",
-    "leaders": [
-      "Amy Kelliher"
-    ],
-    "location": {
-      "city": "Lexington",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Whipple Hill and Arlington Reservoir on a Tuesday",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Application",
-    "startDate": "2026-12-01",
-    "startTime": "9:30 AM",
-    "status": "Waitlist",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NBJx2AO"
-  },
-  {
     "audience": "Adults",
     "chapterId": "0015000001Sg061AAB",
     "coords": {
@@ -11916,7 +11735,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-06",
     "startTime": "9:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12386,36 +12205,6 @@
     "url": "/s/oc-activity/a5UVX000001NCG12AO"
   },
   {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NCJF2A4",
-    "leaders": [
-      "Lawrence Petrone"
-    ],
-    "location": {
-      "city": "South Easton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Fitness Hike – Wheaton Farm",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-11-29",
-    "registration": "closed",
-    "registrationOpenDate": "2026-11-14",
-    "registrationType": "Registration",
-    "startDate": "2026-12-01",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NCJF2A4"
-  },
-  {
     "chapterId": "0015000001Sg05xAAB",
     "coords": {
       "lat": 42.17,
@@ -12444,7 +12233,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-03",
     "startTime": "8:45 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12511,7 +12300,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Skiing;Snowshoeing;Social",
     "startDate": "2027-01-29",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Cross Country",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -12774,34 +12563,6 @@
     "costs": [],
     "difficulty": 3,
     "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NECz2AO",
-    "leaders": [
-      "Christopher Granata"
-    ],
-    "location": {
-      "city": "Glastonbury",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "Central Rock Gym, Indoor climbing",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Climbing & Mountaineering",
-    "startDate": "2026-12-01",
-    "startTime": "3:30 PM",
-    "status": "Published",
-    "subType": "Gym",
-    "timeZone": "US EST",
-    "type": "Climbing & Mountaineering",
-    "url": "/s/oc-activity/a5UVX000001NECz2AO"
-  },
-  {
-    "chapterId": "0015000001Sg05zAAB",
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
     "endDate": "2026-12-08",
     "id": "a5UVX000001NEEb2AO",
     "leaders": [
@@ -12905,7 +12666,7 @@
     "name": "THURSDAY MORNING - BLUE HILLS LOWLAND HIKE!",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-22",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-01",
     "registrationType": "Registration",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -13009,7 +12770,7 @@
     "registrationType": "Registration",
     "startDate": "2027-02-07",
     "startTime": "4:30 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Cross Country",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -13155,39 +12916,6 @@
     "audience": "20’s & 30’s",
     "chapterId": "0015000001Sg05xAAB",
     "coords": {
-      "lat": 42.49,
-      "lon": -72.61
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NFLx2AO",
-    "leaders": [
-      "Ethan Guertin"
-    ],
-    "location": {
-      "city": "Deerfield",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "(20s/30s/40s) Weekly Winter Social - Board Game Night!",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Social",
-    "startDate": "2026-12-01",
-    "startTime": "6:00 PM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NFLx2AO"
-  },
-  {
-    "audience": "20’s & 30’s",
-    "chapterId": "0015000001Sg05xAAB",
-    "coords": {
       "lat": 43.65,
       "lon": -71.88
     },
@@ -13262,37 +12990,6 @@
     "costs": [],
     "difficulty": 4,
     "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NFx32AG",
-    "leaders": [
-      "Pat Grannan"
-    ],
-    "location": {
-      "city": "King of Prussia",
-      "country": "United States",
-      "state": "PA"
-    },
-    "name": "Valley Forge Tuesday Morning Hike",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-12-01",
-    "startTime": "9:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NFx32AG"
-  },
-  {
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.09,
-      "lon": -75.45
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
     "endDate": "2026-12-08",
     "id": "a5UVX000001NG0H2AW",
     "leaders": [
@@ -13347,38 +13044,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NG6j2AG"
-  },
-  {
-    "audience": "20’s & 30’s",
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.42,
-      "lon": -71.11
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NGDB2A4",
-    "leaders": [
-      "Kaitlyn Hung"
-    ],
-    "location": {
-      "city": "Medford",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "20s & 30s Cookie Swap",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-01",
-    "startTime": "6:00 PM",
-    "status": "Published",
-    "subType": "Local Socials",
-    "timeZone": "US EST",
-    "type": "Social",
-    "url": "/s/oc-activity/a5UVX000001NGDB2A4"
   },
   {
     "chapterId": "0015000001Sg069AAB",
@@ -14258,7 +13923,7 @@
     "name": "Winter Hike of Mount Moosilauke",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-01",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-22",
     "registrationType": "Application",
     "startDate": "2026-12-04",
@@ -14508,38 +14173,6 @@
     "url": "/s/oc-activity/a5UVX000001NIID2A4"
   },
   {
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.58,
-      "lon": -75.34
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NIOf2AO",
-    "leaders": [
-      "Joseph Nanfara"
-    ],
-    "location": {
-      "city": "Hellertown",
-      "country": "United States",
-      "state": "PA"
-    },
-    "name": "Saucon Rail Trail Workout-Hellertown PA",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-01",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NIOf2AO"
-  },
-  {
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 44.23,
@@ -14567,7 +14200,7 @@
     "registrationType": "Application",
     "startDate": "2027-02-06",
     "startTime": "9:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Backcountry",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -14627,38 +14260,6 @@
     "url": "/s/oc-activity/a5UVX000001NIWj2AO"
   },
   {
-    "audience": "20’s & 30’s",
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.31,
-      "lon": -72.92
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-01",
-    "id": "a5UVX000001NIYL2A4",
-    "leaders": [
-      "Conrad Ward"
-    ],
-    "location": {
-      "city": "New Haven",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "(20s/30s) New Haven New Member Urban Night Walk",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-12-01",
-    "startTime": "6:15 PM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NIYL2A4"
-  },
-  {
     "chapterId": "0015000001Sg06BAAR",
     "coords": {
       "lat": 40.62,
@@ -14683,7 +14284,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-06",
     "startTime": "1:00 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15801,7 +15402,7 @@
     "secondaryType": "Trail Work",
     "startDate": "2026-12-07",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -16955,7 +16556,7 @@
     "name": "BLUE HILLS THURSDAY MORNING HIKE - EXPLORING THE \"YELLOW TRIANGLES\" TRAIL",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-15",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-01",
     "registrationType": "Registration",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -17107,7 +16708,7 @@
     "name": "Hike the Boroughs - Boroughs Loop Trail (BLT3)",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-01",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-26",
     "registrationType": "Application",
     "secondaryType": "Snowshoeing",
@@ -17147,7 +16748,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
     "startDate": "2026-12-06",
     "startTime": "9:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -17260,8 +16861,8 @@
       "lon": -74.11
     },
     "costs": [],
-    "difficulty": 6,
-    "difficultyLabel": "6 - Strenuous",
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
     "endDate": "2026-12-02",
     "id": "a5UVX000001NMVV2A4",
     "leaders": [
@@ -17350,6 +16951,41 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NMld2AG"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.27,
+      "lon": -71.56
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2027-01-23",
+    "id": "a5UVX000001NMnF2AW",
+    "leaders": [
+      "Emma Shin"
+    ],
+    "location": {
+      "city": "Carroll",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "North & South Twin in January",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-20",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-13",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-23",
+    "startTime": "7:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NMnF2AW"
   },
   {
     "chapterId": "0015000001Sg064AAB",
@@ -17548,6 +17184,41 @@
   },
   {
     "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.25,
+      "lon": -71.62
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2027-03-06",
+    "id": "a5UVX000001NNGH2A4",
+    "leaders": [
+      "Julie Huber"
+    ],
+    "location": {
+      "city": "Bethlehem",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "A Winter Adventure on Galehead",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-03-02",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-02-02",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-03-06",
+    "startTime": "7:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NNGH2A4"
+  },
+  {
+    "audience": "Adults",
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 44.22,
@@ -17639,11 +17310,39 @@
     "registrationType": "Registration",
     "startDate": "2026-12-11",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NNMj2AO"
+  },
+  {
+    "chapterId": "0015000001Sg060AAB",
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2026-12-30",
+    "id": "a5UVX000001NNPx2AO",
+    "leaders": [
+      "Geoffrey Kaiser"
+    ],
+    "location": {
+      "city": "gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Mt Moriah Mid Vacation Week",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-30",
+    "startTime": "8:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NNPx2AO"
   },
   {
     "chapterId": "0015000001Sg061AAB",
@@ -17953,7 +17652,7 @@
     "secondaryType": "Biking",
     "startDate": "2027-06-27",
     "startTime": "1:30 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Road",
     "timeZone": "US EST",
     "type": "Biking",
@@ -18022,6 +17721,37 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NNpl2AG"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 43.3,
+      "lon": -74.22
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-24",
+    "id": "a5UVX000001NNrN2AW",
+    "leaders": [
+      "Russell Faller"
+    ],
+    "location": {
+      "country": "United States"
+    },
+    "name": "Winter Camping & Hiking in the Catskills Where the Snow is Best",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Camping",
+    "startDate": "2027-01-22",
+    "startTime": "1:30 PM",
+    "status": "Published",
+    "subType": "Backpacking",
+    "timeZone": "US EST",
+    "type": "Backpacking",
+    "url": "/s/oc-activity/a5UVX000001NNrN2AW"
   },
   {
     "chapterId": "0015000001Sg05xAAB",
@@ -18154,6 +17884,67 @@
     "url": "/s/oc-activity/a5UVX000001NO972AG"
   },
   {
+    "chapterId": "001UN00000bpnMdYAI",
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2026-12-09",
+    "id": "a5UVX000001NOFZ2A4",
+    "keywords": "Community Engagement, Inclusion, Working Group, Diversity, Equity, Culture, Policy, Practice",
+    "leaders": [
+      "Kurell Julien"
+    ],
+    "location": {
+      "country": "United States"
+    },
+    "name": "Volunteer Inclusion Working Group | Information & Engagement Session",
+    "program": "Volunteer Opportunity",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Social;Volunteer Opportunities",
+    "startDate": "2026-12-09",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Committee Work",
+    "timeZone": "US EST",
+    "type": "Volunteer Opportunities",
+    "url": "/s/oc-activity/a5UVX000001NOFZ2A4"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.91,
+      "lon": -71.36
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-23",
+    "id": "a5UVX000001NONd2AO",
+    "leaders": [
+      "Julie Huber"
+    ],
+    "location": {
+      "city": "Albany",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "A Late January Hike of Mt Passaconaway",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-20",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-03",
+    "registrationType": "Application",
+    "startDate": "2027-01-23",
+    "startTime": "8:15 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NONd2AO"
+  },
+  {
     "chapterId": "0015000001Sg05zAAB",
     "coords": {
       "lat": 41.33,
@@ -18218,5 +18009,371 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NOU52AO"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.38,
+      "lon": -74.95
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-27",
+    "id": "a5UVX000001NPEr2AO",
+    "leaders": [
+      "Patricia Woodruff"
+    ],
+    "location": {
+      "city": "Lambertville",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "20s/ 30s Hike: 5 mile Lambertville D&R canal and holiday lights hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-27",
+    "startTime": "3:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPEr2AO"
+  },
+  {
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.59,
+      "lon": -71.86
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-10",
+    "id": "a5UVX000001NPGT2A4",
+    "keywords": "Hike, Pachaug, Mt Misery",
+    "leaders": [
+      "Barry Black"
+    ],
+    "location": {
+      "city": "Voluntown",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Mount Misery Loop, Pachaug State Forest",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-10",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPGT2A4"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.28,
+      "lon": -74.09
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-06",
+    "id": "a5UVX000001NPRl2AO",
+    "leaders": [
+      "Jay Beilis"
+    ],
+    "location": {
+      "city": "Woodbury",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Lake Tiorati 8 miles 9:30 a.m. (Moderate)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-06",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPRl2AO"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.48,
+      "lon": -71.88
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-12",
+    "id": "a5UVX000001NPTN2A4",
+    "leaders": [
+      "Tracy Hawes"
+    ],
+    "location": {
+      "city": "Princeton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Mount Wachusetts Hike",
+    "program": "Volunteer Led",
+    "registerByDate": "2026-12-10",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-02",
+    "registrationType": "Application",
+    "secondaryType": "Snowshoeing",
+    "startDate": "2026-12-12",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPTN2A4"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 44.22,
+      "lon": -74.46
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-01",
+    "id": "a5UVX000001NPZp2AO",
+    "leaders": [
+      "David Mong"
+    ],
+    "location": {
+      "city": "Tupper Lake",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Snowshoe hike of Ampersand Mountain in the Adirondacks (Vigorous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Skiing;Snowshoeing",
+    "startDate": "2027-02-01",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPZp2AO"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg065AAB",
+    "coords": {
+      "lat": 44.27,
+      "lon": -69.08
+    },
+    "costs": [
+      4
+    ],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-21",
+    "id": "a5UVX000001NPbR2AW",
+    "keywords": "hike, Solstice, Bald Rock",
+    "leaders": [
+      "Carol Dean"
+    ],
+    "location": {
+      "city": "Lincolnville",
+      "country": "United States",
+      "state": "ME"
+    },
+    "name": "Nature Focused Moonrise Winter Solstice Hike on Bald Rock Mountain, Lincolnville",
+    "program": "Volunteer Led",
+    "registerByDate": "2026-12-17",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-01",
+    "registrationType": "Application",
+    "secondaryType": "Nature Walks",
+    "startDate": "2026-12-21",
+    "startTime": "11:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPbR2AW"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.09,
+      "lon": -75.45
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-15",
+    "id": "a5UVX000001NPd32AG",
+    "leaders": [
+      "Pat Grannan"
+    ],
+    "location": {
+      "city": "King of Prussia",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Valley Forge Tuesday Morning Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-15",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPd32AG"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.97,
+      "lon": -74.45
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-09",
+    "id": "a5UVX000001NPjV2AW",
+    "leaders": [
+      "David Mong"
+    ],
+    "location": {
+      "city": "Claryville",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Two Night Sled/Backpack to the Slide Mountain Wilderness in the Catskills - Climb of Table & Peekamoose",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Skiing;Snowshoeing",
+    "startDate": "2027-01-07",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Backpacking",
+    "timeZone": "US EST",
+    "type": "Backpacking",
+    "url": "/s/oc-activity/a5UVX000001NPjV2AW"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.3,
+      "lon": -71.98
+    },
+    "costs": [
+      5
+    ],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2026-12-20",
+    "id": "a5UVX000001NPl72AG",
+    "keywords": "20s&30s young members trail cult trailcult jackalope society jackalopes social hike fun casual afternoon tea",
+    "leaders": [
+      "Robert Gonzalez"
+    ],
+    "location": {
+      "city": "Spencer",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Solstice Eve with the Jackalope Society",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-20",
+    "startTime": "12:00 PM",
+    "status": "Published",
+    "subType": "Local Socials",
+    "timeZone": "US EST",
+    "type": "Social",
+    "url": "/s/oc-activity/a5UVX000001NPl72AG"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 42.31,
+      "lon": -74.19
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001NPmj2AG",
+    "leaders": [
+      "David Mong"
+    ],
+    "location": {
+      "city": "Windham",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Climb of Windham High Peak in the Catskills (Moderate)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-10",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NPmj2AG"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults",
+    "chapterId": "0015000001Sg060AAB",
+    "coords": {
+      "lat": 43.65,
+      "lon": -71.88
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-28",
+    "id": "a5UVX000001NPpx2AG",
+    "keywords": "crampons ,snow shoeing, advanced  winter above treeline travel",
+    "leaders": [
+      "Diana Moore"
+    ],
+    "location": {
+      "city": "Alexandria",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Advanced winter  wilderness travel AMCNH Winter school",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Snowshoeing",
+    "startDate": "2027-02-26",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Snowshoeing",
+    "timeZone": "US EST",
+    "type": "Snowshoeing",
+    "url": "/s/oc-activity/a5UVX000001NPpx2AG"
   }
 ]
