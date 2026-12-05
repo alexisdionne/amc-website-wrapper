@@ -3740,7 +3740,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-08",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4896,7 +4896,7 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2026-12-05",
     "startTime": "8:30 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4964,40 +4964,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001LEsD2AW"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 43.52,
-      "lon": -71.31
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-05",
-    "id": "a5UVX000001LG9F2AW",
-    "leaders": [
-      "Amy Kelliher"
-    ],
-    "location": {
-      "city": "Alton",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "A Pre-Winter Adventure Hike in the Belknaps",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-03",
-    "registration": "closed",
-    "registrationOpenDate": "2026-11-09",
-    "registrationType": "Application",
-    "startDate": "2026-12-05",
-    "startTime": "All Day",
-    "status": "Waitlist",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001LG9F2AW"
   },
   {
     "audience": "Adults",
@@ -6308,7 +6274,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-08",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7693,7 +7659,7 @@
     "secondaryType": "Outdoor Leadership Training",
     "startDate": "2027-04-03",
     "startTime": "8:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Wilderness First Aid",
     "timeZone": "US EST",
     "type": "Wilderness First Aid",
@@ -9055,7 +9021,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-05",
     "startTime": "8:30 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11308,7 +11274,7 @@
     "name": "Moose Hill Farm Loop",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-05",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-22",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -11994,7 +11960,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-10",
     "startTime": "9:45 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -13467,7 +13433,7 @@
     "name": "MOOSILAUKE and possibly SOUTH PEAK on a Weekday",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-05",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-22",
     "registrationType": "Application",
     "startDate": "2026-12-08",
@@ -14136,7 +14102,7 @@
       "lon": -71.31
     },
     "costs": [
-      15
+      150
     ],
     "difficulty": 4,
     "difficultyLabel": "4 - Moderate",
@@ -16989,6 +16955,40 @@
     "url": "/s/oc-activity/a5UVX000001NNsz2AG"
   },
   {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg066AAB",
+    "coords": {
+      "lat": 41.5,
+      "lon": -71.77
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-13",
+    "id": "a5UVX000001NNub2AG",
+    "keywords": "Narragansett",
+    "leaders": [
+      "Jared Mitchell"
+    ],
+    "location": {
+      "city": "Hopkinton",
+      "country": "United States",
+      "state": "RI"
+    },
+    "name": "20s & 30s Narragansett Trail - Long Pond Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-13",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NNub2AG"
+  },
+  {
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 40.69,
@@ -18973,6 +18973,39 @@
     "url": "/s/oc-activity/a5UVX000001NRjh2AG"
   },
   {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.06,
+      "lon": -71.11
+    },
+    "costs": [
+      20
+    ],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001NRoX2AW",
+    "leaders": [
+      "Mark Lepage"
+    ],
+    "location": {
+      "city": "Conway",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Boston Ski - Intro to Uphill - Cranmore Mountain NH",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-10",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Backcountry",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001NRoX2AW"
+  },
+  {
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 40.75,
@@ -19128,5 +19161,70 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NS1R2AW"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.09
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-05",
+    "id": "a5UVX000001NSFx2AO",
+    "leaders": [
+      "Gerard Campbell"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #3",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-03",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-16",
+    "registrationType": "Application",
+    "startDate": "2027-01-05",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NSFx2AO"
+  },
+  {
+    "chapterId": "0015000001Sg065AAB",
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-20",
+    "id": "a5UVX000001NSJB2A4",
+    "keywords": "hike, snowshoe, maine, winter",
+    "leaders": [
+      "Denise Fredette"
+    ],
+    "location": {
+      "city": "Stratton",
+      "country": "United States",
+      "state": "ME"
+    },
+    "name": "Cranberry Peak Snowshoe",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-16",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-05",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
+    "startDate": "2027-02-20",
+    "startTime": "8:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NSJB2A4"
   }
 ]
