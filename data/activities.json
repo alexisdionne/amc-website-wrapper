@@ -3673,7 +3673,7 @@
     "name": "THE PROGRESSIVE HIKING SERIES – HIKE #12",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-06",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-24",
     "registrationType": "Registration",
     "startDate": "2026-12-08",
@@ -4995,9 +4995,9 @@
     "name": "SEM Beginner Winter Hiking Series #3 - Mt. Greylock -  Adams, MA",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-02",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-06",
-    "registrationType": "Registration",
+    "registrationType": "Application",
     "startDate": "2027-01-09",
     "startTime": "8:00 AM",
     "status": "Published",
@@ -6073,13 +6073,13 @@
     "name": "Fall Tuesday Morning Blue Hills Conditioning Hike #12",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-06",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-24",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-08",
     "startTime": "10:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6149,40 +6149,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001M6PZ2A0"
-  },
-  {
-    "chapterId": "0015000001Sg069AAB",
-    "coords": {
-      "lat": 42.86,
-      "lon": -72.11
-    },
-    "costs": [],
-    "difficulty": 6,
-    "difficultyLabel": "6 - Strenuous",
-    "endDate": "2027-01-09",
-    "id": "a5UVX000001M6W12AK",
-    "keywords": "Winter hiking, snowshoeing, winter",
-    "leaders": [
-      "Donald C Davies"
-    ],
-    "location": {
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Explore Your Inner Winter Hiker (Track II): Mt. Monadnock (Group A)",
-    "program": "Volunteer Led",
-    "registerByDate": "2027-01-06",
-    "registration": "open",
-    "registrationOpenDate": "2026-11-15",
-    "registrationType": "Application",
-    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
-    "startDate": "2027-01-09",
-    "startTime": "7:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001M6W12AK"
   },
   {
     "chapterId": "0015000001Sg069AAB",
@@ -11853,7 +11819,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
     "startDate": "2027-01-22",
     "startTime": "All Day",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Local Socials",
     "timeZone": "US EST",
     "type": "Social",
@@ -12519,7 +12485,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-10",
     "startTime": "8:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12940,7 +12906,7 @@
     "name": "Fitness Hike at Moose Hill Farm a Trustees Property",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-06",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-27",
     "registrationType": "Registration",
     "startDate": "2026-12-08",
@@ -14120,7 +14086,7 @@
     "name": "Hiking with Trailwork in the Blue Hills",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-06",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-24",
     "registrationType": "Registration",
     "secondaryType": "Trail Work",
@@ -17138,7 +17104,7 @@
     "registrationType": "Show & Go",
     "startDate": "2026-12-11",
     "startTime": "5:30 PM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Local Socials",
     "timeZone": "US EST",
     "type": "Social",
@@ -17581,7 +17547,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "Winter Trail Trace the Blue Bills - W4TT",
+    "name": "Winter Trail Trace the Blue Hills - W4TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-21",
     "registration": "not-yet",
@@ -17615,7 +17581,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "Winter Trail Trace the Blue Bills - W3TT",
+    "name": "Winter Trail Trace the Blue Hills - W3TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-21",
     "registration": "not-yet",
@@ -17649,7 +17615,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "Winter Trail Trace the Blue Bills - W4TT",
+    "name": "Winter Trail Trace the Blue Hills - W4TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-23",
     "registration": "not-yet",
@@ -17683,7 +17649,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "Winter Trail Trace the Blue Bills - W3TT",
+    "name": "Winter Trail Trace the Blue Hills - W3TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-24",
     "registration": "not-yet",
@@ -18222,6 +18188,40 @@
   },
   {
     "audience": "Adults",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.35,
+      "lon": -75.87
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2026-12-13",
+    "id": "a5UVX000001NS332AG",
+    "keywords": "Hike",
+    "leaders": [
+      "George Rockett"
+    ],
+    "location": {
+      "city": "Reading",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Mount Penn, A Nine ish Mile Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-13",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NS332AG"
+  },
+  {
+    "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 42.21,
@@ -18348,5 +18348,163 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NSMP2A4"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.31,
+      "lon": -72.92
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2026-12-15",
+    "id": "a5UVX000001NSO12AO",
+    "leaders": [
+      "Conrad Ward"
+    ],
+    "location": {
+      "city": "New Haven",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "20s/30s New Haven Urban Night Walk",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-15",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NSO12AO"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.31,
+      "lon": -72.92
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2026-12-30",
+    "id": "a5UVX000001NSSr2AO",
+    "leaders": [
+      "Conrad Ward"
+    ],
+    "location": {
+      "city": "New Haven",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "20s/30s New Haven Urban Night Walk",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-30",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NSSr2AO"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg064AAB",
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-08",
+    "id": "a5UVX000001NScX2AW",
+    "leaders": [
+      "David Lamb"
+    ],
+    "location": {
+      "city": "Manhattan, NY",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "THE WONDERFUL HOLIDAY WINDOWS OF MIDTOWN MANHATTAN (Easy)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-08",
+    "startTime": "12:30 PM",
+    "status": "Published",
+    "subType": "Local Walks",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NScX2AW"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.09
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-05",
+    "id": "a5UVX000001NSe92AG",
+    "leaders": [
+      "William Belben"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #3",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-03",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-23",
+    "registrationType": "Application",
+    "startDate": "2027-01-05",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NSe92AG"
+  },
+  {
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.46,
+      "lon": -73.33
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2026-12-13",
+    "id": "a5UVX000001NSkb2AG",
+    "keywords": "Hike, Lillinonah Trail, Newtown",
+    "leaders": [
+      "Thomas Ebersold"
+    ],
+    "location": {
+      "city": "Newtown",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Hike, Lillinonah Trail, Newtown",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-13",
+    "startTime": "12:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NSkb2AG"
   }
 ]
