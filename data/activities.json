@@ -1733,7 +1733,7 @@
       "lon": -74.64
     },
     "costs": [
-      5
+      40
     ],
     "difficulty": 4,
     "difficultyLabel": "4 - Moderate",
@@ -2475,7 +2475,7 @@
     "name": "Boston Chapter Hiking/Backpacking Committee Meeting",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-08",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-11",
     "registrationType": "Registration",
     "startDate": "2026-12-08",
@@ -4219,7 +4219,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-01",
     "startTime": "8:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4406,7 +4406,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-13",
     "startTime": "All Day",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4656,6 +4656,41 @@
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
     "url": "/s/oc-activity/a5UVX000001L5dd2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.28,
+      "lon": -71.69
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2026-12-13",
+    "id": "a5UVX000001L6uf2AC",
+    "keywords": "summit, 4000, view",
+    "leaders": [
+      "Robert Mackin"
+    ],
+    "location": {
+      "city": "Bethlehem",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Mount Garfield",
+    "program": "Volunteer Led",
+    "registerByDate": "2026-12-10",
+    "registration": "open",
+    "registrationOpenDate": "2026-10-30",
+    "registrationType": "Application",
+    "startDate": "2026-12-13",
+    "startTime": "8:00 AM",
+    "status": "Waitlist",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001L6uf2AC"
   },
   {
     "audience": "Adults",
@@ -5229,7 +5264,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-27",
     "startTime": "8:30 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6596,7 +6631,7 @@
     "name": "SEM Winter Hike & Learn #1",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-08",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-22",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -6637,7 +6672,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-19",
     "startTime": "9:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7902,7 +7937,7 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2026-12-13",
     "startTime": "8:30 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -8554,7 +8589,7 @@
     "name": "DAR State Forest",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-07",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-24",
     "registrationType": "Registration",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -9331,6 +9366,41 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001N8XN2A0"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.13,
+      "lon": -71.21
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-31",
+    "id": "a5UVX000001N8cD2AS",
+    "leaders": [
+      "Annemarie McKee"
+    ],
+    "location": {
+      "city": "Sharon",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Thursday Morning Series Hike at Moose Hill Farm",
+    "program": "Volunteer Led",
+    "registerByDate": "2026-12-28",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-08",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-31",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001N8cD2AS"
   },
   {
     "audience": "Adults",
@@ -11332,7 +11402,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-10",
     "startTime": "9:45 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12348,7 +12418,9 @@
     },
     "name": "Tom leads Mt Tom/ Holyoke MA.",
     "program": "Volunteer Led",
-    "registration": "open",
+    "registerByDate": "2026-12-07",
+    "registration": "closed",
+    "registrationOpenDate": "2026-11-21",
     "registrationType": "Application",
     "startDate": "2026-12-12",
     "startTime": "10:00 AM",
@@ -13470,6 +13542,42 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NJUP2A4"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44,
+      "lon": -71.37
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-16",
+    "id": "a5UVX000001NJe52AG",
+    "keywords": "Winter Hiking Programm, Mt. Hedgehog NH, 52 WAV, Winter hiking NH",
+    "leaders": [
+      "Rosa Zhang"
+    ],
+    "location": {
+      "city": "Albany",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "WHP: Mt. Hedgehog",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-14",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-20",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-16",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NJe52AG"
   },
   {
     "chapterId": "0015000001Sg069AAB",
@@ -15876,7 +15984,7 @@
       "lon": -70.49
     },
     "costs": [
-      150
+      125
     ],
     "difficulty": 3,
     "difficultyLabel": "3 - Easy",
@@ -15898,7 +16006,7 @@
     "secondaryType": "Skiing",
     "startDate": "2027-02-26",
     "startTime": "5:00 PM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Alpine/Lift Service",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -16110,9 +16218,7 @@
       "lat": 44.27,
       "lon": -69.08
     },
-    "costs": [
-      4
-    ],
+    "costs": [],
     "difficulty": 4,
     "difficultyLabel": "4 - Moderate",
     "endDate": "2026-12-21",
@@ -17089,7 +17195,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-15",
     "startTime": "9:30 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18470,6 +18576,39 @@
     "url": "/s/oc-activity/a5UVX000001NSsf2AG"
   },
   {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.44,
+      "lon": -71.57
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-13",
+    "id": "a5UVX000001NSvt2AG",
+    "keywords": "bolton, worcester, hike, walk, 20s and 30s",
+    "leaders": [
+      "Laura Reynolds"
+    ],
+    "location": {
+      "city": "Bolton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "20s/30s Sunday Afternoon Hike, Bolton MA",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2026-12-13",
+    "startTime": "11:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NSvt2AG"
+  },
+  {
     "chapterId": "0015000001Sg05zAAB",
     "coords": {
       "lat": 41.42,
@@ -18855,6 +18994,37 @@
     "url": "/s/oc-activity/a5UVX000001NTbp2AG"
   },
   {
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.71,
+      "lon": -72.65
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-23",
+    "id": "a5UVX000001NTgf2AG",
+    "leaders": [
+      "Dale Geslien"
+    ],
+    "location": {
+      "city": "Wethersfield",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Wethersfield Heritage Walk",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2026-12-23",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NTgf2AG"
+  },
+  {
     "chapterId": "0015000001Sg060AAB",
     "costs": [
       10
@@ -18905,7 +19075,7 @@
     "name": "Hiking with Trailwork in the Blue Hills",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-20",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-08",
     "registrationType": "Registration",
     "secondaryType": "Trail Work",
@@ -18982,5 +19152,139 @@
     "timeZone": "US EST",
     "type": "Skiing",
     "url": "/s/oc-activity/a5UVX000001NToj2AG"
+  },
+  {
+    "chapterId": "0015000001Sg060AAB",
+    "coords": {
+      "lat": 43.43,
+      "lon": -71.9
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-21",
+    "id": "a5UVX000001NTvB2AW",
+    "keywords": "Backcountry Skiing, AT, ski touring",
+    "leaders": [
+      "Chris Peter"
+    ],
+    "location": {
+      "city": "Wilmot",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Pike Glades- GBA",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-18",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-21",
+    "registrationType": "Application",
+    "secondaryType": "Skiing",
+    "startDate": "2027-02-21",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Backcountry",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001NTvB2AW"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.08
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2026-12-28",
+    "id": "a5UVX000001NU6T2AW",
+    "keywords": "trailwork",
+    "leaders": [
+      "Joanne Newton"
+    ],
+    "location": {
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Hiking with Trailwork in the Blue Hills",
+    "program": "Volunteer Led",
+    "registerByDate": "2026-12-27",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-08",
+    "registrationType": "Registration",
+    "secondaryType": "Trail Work",
+    "startDate": "2026-12-28",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NU6T2AW"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.41,
+      "lon": -75.04
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-06",
+    "id": "a5UVX000001NUCv2AO",
+    "leaders": [
+      "Theresa Oravec"
+    ],
+    "location": {
+      "city": "Stockton",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "8 Mile Hike: Bulls Island to Stockton Loop",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-06",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NUCv2AO"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 40.99,
+      "lon": -73.91
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-01",
+    "id": "a5UVX000001NUMb2AO",
+    "keywords": "NYGrowth C2T First Day Jan 1 Family Families Kid Kids Youth",
+    "leaders": [
+      "Eileen Yin"
+    ],
+    "location": {
+      "city": "Alpine",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running;Nature & Arts;Social;Nature Walks",
+    "startDate": "2027-01-01",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Festivals & Celebrations",
+    "timeZone": "US EST",
+    "type": "Social",
+    "url": "/s/oc-activity/a5UVX000001NUMb2AO"
   }
 ]
