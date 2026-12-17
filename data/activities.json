@@ -5445,12 +5445,12 @@
     "name": "A Winter Exploration of the Wilderness in Essex, on the North Shore",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-03",
     "registrationType": "Application",
     "startDate": "2026-12-19",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -5516,7 +5516,7 @@
     "name": "SEM Winter Hike & Learn #2",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-28",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -8090,8 +8090,8 @@
     "name": "WHP: Above Treeline Workshop",
     "program": "Volunteer Led",
     "registerByDate": "2027-02-17",
-    "registration": "not-yet",
-    "registrationOpenDate": "2026-12-22",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-15",
     "registrationType": "Application",
     "startDate": "2027-02-19",
     "startTime": "All Day",
@@ -9060,7 +9060,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-03",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10030,7 +10030,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-17",
     "startTime": "6:00 PM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Local Socials",
     "timeZone": "US EST",
     "type": "Social",
@@ -11593,7 +11593,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-19",
     "startTime": "5:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15850,42 +15850,6 @@
   },
   {
     "audience": "Adults",
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 44.15,
-      "lon": -71.19
-    },
-    "costs": [
-      15
-    ],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2027-01-10",
-    "id": "a5UVX000001NVtl2AG",
-    "keywords": "BCMC, Ice Climbing, AMC Boston Climbers",
-    "leaders": [
-      "Jordan Brauer"
-    ],
-    "location": {
-      "city": "Jackson",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "[BCMC] 2027 Ice Season January Jumpstart Community Weekend - AMC Boston Climbers",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Application",
-    "secondaryType": "Climbing & Mountaineering",
-    "startDate": "2027-01-08",
-    "startTime": "7:00 PM",
-    "status": "Published",
-    "subType": "Lodges, Huts, Camps, Cabins, & Campsites",
-    "timeZone": "US EST",
-    "type": "Camping",
-    "url": "/s/oc-activity/a5UVX000001NVtl2AG"
-  },
-  {
-    "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 42.16,
@@ -18004,6 +17968,39 @@
     "url": "/s/oc-activity/a5UVX000001NZCb2AO"
   },
   {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.63,
+      "lon": -70.92
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-21",
+    "id": "a5UVX000001NZFp2AO",
+    "leaders": [
+      "Jonathan Unger"
+    ],
+    "location": {
+      "city": "Topsfield",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Explore the Ipswich River Wildlife Sanctuary in Winter",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-19",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-05",
+    "registrationType": "Registration",
+    "startDate": "2027-01-21",
+    "startTime": "11:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NZFp2AO"
+  },
+  {
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 40.73,
@@ -18445,5 +18442,168 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Na2D2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.6,
+      "lon": -71.57
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-19",
+    "id": "a5UVX000001Na5R2AS",
+    "keywords": "Groton, LWHBoston, Local Walks/Hikes, AMC, hikes",
+    "leaders": [
+      "Marc Hurwitz"
+    ],
+    "location": {
+      "city": "Groton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Bates Land, Indian Hill, and Rocky Hill Wildlife Sanctuary in Groton",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-19",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Na5R2AS"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.23,
+      "lon": -74.06
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-18",
+    "id": "a5UVX000001NaDV2A0",
+    "keywords": "hiking, vigorous to moderate",
+    "leaders": [
+      "Rolande Hodel"
+    ],
+    "location": {
+      "city": "Stony Point",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Rerouted Friday hike!!!   Gate Hill, R 106 parking at SBM trail (Moderate)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-18",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NaDV2A0"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.3,
+      "lon": -74.03
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2026-12-23",
+    "id": "a5UVX000001NaF72AK",
+    "keywords": "hiking, moderate",
+    "leaders": [
+      "Rolande Hodel"
+    ],
+    "location": {
+      "city": "Woodbury",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Anthony Wayne to Silvermine Lake 9:00 AM (Vigorous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2026-12-23",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NaF72AK"
+  },
+  {
+    "chapterId": "0015000001Sg060AAB",
+    "coords": {
+      "lat": 43.19,
+      "lon": -71.53
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-02-18",
+    "id": "a5UVX000001NaVF2A0",
+    "leaders": [
+      "Adam Berthiaume"
+    ],
+    "location": {
+      "city": "Concord",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Indoor Rock Climbing",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Social",
+    "startDate": "2027-02-18",
+    "startTime": "6:30 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NaVF2A0"
+  },
+  {
+    "chapterId": "0015000001Sg060AAB",
+    "coords": {
+      "lat": 43.19,
+      "lon": -71.53
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-03-18",
+    "id": "a5UVX000001NaWr2AK",
+    "keywords": "rock, climb, social, gym",
+    "leaders": [
+      "Adam Berthiaume"
+    ],
+    "location": {
+      "city": "Concord",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Indoor Rock Climbing",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Social",
+    "startDate": "2027-03-18",
+    "startTime": "6:30 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NaWr2AK"
   }
 ]
