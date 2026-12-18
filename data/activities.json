@@ -519,7 +519,7 @@
     "secondaryType": "Adventure Travel",
     "startDate": "2027-03-29",
     "startTime": "All Day",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Adventure Travel",
     "timeZone": "US EST",
     "type": "Adventure Travel",
@@ -2583,7 +2583,7 @@
     "name": "Lodge to Lodge Ski Tour in the Maine Woods",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-09-01",
     "registrationType": "Application",
     "secondaryType": "Snowshoeing",
@@ -3062,38 +3062,6 @@
     "timeZone": "US EST",
     "type": "Skiing",
     "url": "/s/oc-activity/a5UVX000001IwzR2AS"
-  },
-  {
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.48,
-      "lon": -71.11
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001J5g92AC",
-    "leaders": [
-      "Ada Ao-Baslock"
-    ],
-    "location": {
-      "city": "Stoneham",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "[BCMC] GYM NIGHT @CRG STONEHAM",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Climbing & Mountaineering",
-    "startDate": "2026-12-17",
-    "startTime": "6:00 PM",
-    "status": "Published",
-    "subType": "Gym",
-    "timeZone": "US EST",
-    "type": "Climbing & Mountaineering",
-    "url": "/s/oc-activity/a5UVX000001J5g92AC"
   },
   {
     "chapterId": "0015000001Sg065AAB",
@@ -3653,7 +3621,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-01",
     "startTime": "8:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4118,7 +4086,7 @@
     "name": "Catskills Backcountry Ski Touring - 12/20/26",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-18",
-    "registration": "open",
+    "registration": "closed",
     "registrationType": "Application",
     "secondaryType": "Skiing",
     "startDate": "2026-12-20",
@@ -4163,29 +4131,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001LVMn2AO"
-  },
-  {
-    "chapterId": "001UN00000bpnMdYAI",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001LZ5R2AW",
-    "keywords": "President's Society, PS",
-    "leaders": [
-      "Luke Gerard Moss Bartol"
-    ],
-    "name": "AMC Virtual Town Hall sponsored by the AMC President's Society",
-    "program": "Staff Activities",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-12-17",
-    "startTime": "4:00 PM",
-    "status": "Published",
-    "subType": "Festivals & Celebrations",
-    "timeZone": "US EST",
-    "type": "Social",
-    "url": "/s/oc-activity/a5UVX000001LZ5R2AW"
   },
   {
     "chapterId": "0015000001Sg069AAB",
@@ -4495,7 +4440,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-22",
     "startTime": "6:00 PM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -5326,40 +5271,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001M7ez2AC"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 39.97,
-      "lon": -74.31
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001M7rt2AC",
-    "keywords": "Cape Hikes",
-    "leaders": [
-      "Janet Kaiser"
-    ],
-    "location": {
-      "city": "Wellfleet",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Cape Hikes: cross cape hike, Truro/Wellfleet",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-17",
-    "startTime": "9:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001M7rt2AC"
   },
   {
     "chapterId": "0015000001TGzFBAA1",
@@ -7617,7 +7528,7 @@
     "name": "Boston Ski- Wildcat Valley Trail Up & Down",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-28",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-18",
     "registrationType": "Application",
     "secondaryType": "Skiing",
@@ -7656,37 +7567,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001N6KH2A0"
-  },
-  {
-    "chapterId": "0015000001Sg064AAB",
-    "coords": {
-      "lat": 41.38,
-      "lon": -73.9
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001N6tl2AC",
-    "leaders": [
-      "Anastasia Tavarez"
-    ],
-    "location": {
-      "city": "West Point",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Appalachian Trail NY Hike: NY 9D to Old Albany Post Rd 8.6 mi (Vigorous)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-17",
-    "startTime": "8:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001N6tl2AC"
   },
   {
     "audience": "20’s & 30’s;55+;Adults",
@@ -7989,7 +7869,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-19",
     "startTime": "7:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -8090,8 +7970,8 @@
     "name": "WHP: Above Treeline Workshop",
     "program": "Volunteer Led",
     "registerByDate": "2027-02-17",
-    "registration": "open",
-    "registrationOpenDate": "2026-12-15",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-22",
     "registrationType": "Application",
     "startDate": "2027-02-19",
     "startTime": "All Day",
@@ -9754,7 +9634,7 @@
     "name": "Women's Night at CRG Hadley!",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-18",
     "registrationType": "Registration",
     "secondaryType": "Social",
@@ -9765,39 +9645,6 @@
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
     "url": "/s/oc-activity/a5UVX000001NFtp2AG"
-  },
-  {
-    "chapterId": "0015000001Sg069AAB",
-    "coords": {
-      "lat": 42.71,
-      "lon": -71.89
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NG6j2AG",
-    "leaders": [
-      "Carol Straney"
-    ],
-    "location": {
-      "city": "Ashby",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Mount Watatic to Stony Top",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-16",
-    "registration": "closed",
-    "registrationOpenDate": "2026-12-03",
-    "registrationType": "Application",
-    "startDate": "2026-12-17",
-    "startTime": "8:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NG6j2AG"
   },
   {
     "chapterId": "0015000001Sg069AAB",
@@ -10004,39 +9851,6 @@
     "url": "/s/oc-activity/a5UVX000001NGl32AG"
   },
   {
-    "audience": "20’s & 30’s",
-    "chapterId": "0015000001Sg069AAB",
-    "coords": {
-      "lat": 42.42,
-      "lon": -71.69
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NGmf2AG",
-    "keywords": "holiday, Christmas",
-    "leaders": [
-      "Zenya Molnar"
-    ],
-    "location": {
-      "city": "Clinton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Worcester 20s & 30s Holiday Social",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-17",
-    "startTime": "6:00 PM",
-    "status": "Published",
-    "subType": "Local Socials",
-    "timeZone": "US EST",
-    "type": "Social",
-    "url": "/s/oc-activity/a5UVX000001NGmf2AG"
-  },
-  {
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 41.56,
@@ -10068,38 +9882,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NGoH2AW"
-  },
-  {
-    "chapterId": "0015000001Sg060AAB",
-    "coords": {
-      "lat": 43.19,
-      "lon": -71.53
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NGpt2AG",
-    "leaders": [
-      "Adam Berthiaume"
-    ],
-    "location": {
-      "city": "Concord",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Indoor Rock Climbing",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Social",
-    "startDate": "2026-12-17",
-    "startTime": "6:30 PM",
-    "status": "Published",
-    "subType": "Gym",
-    "timeZone": "US EST",
-    "type": "Climbing & Mountaineering",
-    "url": "/s/oc-activity/a5UVX000001NGpt2AG"
   },
   {
     "chapterId": "0015000001Sg060AAB",
@@ -10997,42 +10779,6 @@
     "url": "/s/oc-activity/a5UVX000001NK3t2AG"
   },
   {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 44.15,
-      "lon": -71.19
-    },
-    "costs": [
-      15
-    ],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-20",
-    "id": "a5UVX000001NKOr2AO",
-    "keywords": "Ice climbing, Mixed Climbing, Climbing, Mountaineering, Skiing, Snowboarding, Hiking, Cabin",
-    "leaders": [
-      "Seda Salar"
-    ],
-    "location": {
-      "city": "Jackson",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "[BCMC]   2027 Ice Season December Dust Off Community Weekend - AMC Boston Climbers",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Application",
-    "secondaryType": "Climbing & Mountaineering",
-    "startDate": "2026-12-18",
-    "startTime": "7:00 PM",
-    "status": "Published",
-    "subType": "Lodges, Huts, Camps, Cabins, & Campsites",
-    "timeZone": "US EST",
-    "type": "Camping",
-    "url": "/s/oc-activity/a5UVX000001NKOr2AO"
-  },
-  {
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 43.87,
@@ -11894,74 +11640,6 @@
   },
   {
     "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.64,
-      "lon": -74.82
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NLsn2AG",
-    "leaders": [
-      "Peni MacMeekin"
-    ],
-    "location": {
-      "city": "Lebanon",
-      "country": "United States",
-      "state": "NJ"
-    },
-    "name": "Windy Acres hike - 4.5 miles",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-17",
-    "startTime": "9:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NLsn2AG"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 42.21,
-      "lon": -71.09
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NLuP2AW",
-    "keywords": "hike, hills, thursday, moderate",
-    "leaders": [
-      "Ken Cohen"
-    ],
-    "location": {
-      "city": "Milton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "BLUE HILLS THURSDAY MORNING HIKE - EXPLORING THE \"YELLOW TRIANGLES\" TRAIL",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-15",
-    "registration": "closed",
-    "registrationOpenDate": "2026-12-01",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-17",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NLuP2AW"
-  },
-  {
-    "chapterId": "0015000001Sg06BAAR",
     "costs": [],
     "difficulty": 1,
     "difficultyLabel": "1 - Accessible",
@@ -12049,40 +11727,6 @@
     "url": "/s/oc-activity/a5UVX000001NMIb2AO"
   },
   {
-    "chapterId": "0015000001Sg069AAB",
-    "coords": {
-      "lat": 42.24,
-      "lon": -71.61
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NMSH2A4",
-    "leaders": [
-      "Joe Massery"
-    ],
-    "location": {
-      "city": "Westborough",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Hike the Boroughs - Westboro Charm Bracelet (WCB5)",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-15",
-    "registration": "closed",
-    "registrationOpenDate": "2026-11-26",
-    "registrationType": "Application",
-    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
-    "startDate": "2026-12-17",
-    "startTime": "9:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NMSH2A4"
-  },
-  {
     "chapterId": "0015000001Sg06BAAR",
     "coords": {
       "lat": 40.89,
@@ -12146,6 +11790,40 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NMYj2AO"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.6,
+      "lon": -70.69
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-09",
+    "id": "a5UVX000001NMgn2AG",
+    "leaders": [
+      "Jonathan Unger"
+    ],
+    "location": {
+      "city": "Gloucester",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Ravenswood Park",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-07",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-31",
+    "registrationType": "Application",
+    "secondaryType": "Biking",
+    "startDate": "2027-01-09",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NMgn2AG"
   },
   {
     "audience": "Adults",
@@ -12319,37 +11997,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NNPx2AO"
-  },
-  {
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.28,
-      "lon": -72.7
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NNjJ2AW",
-    "leaders": [
-      "Dennis Jakiela"
-    ],
-    "location": {
-      "city": "Guilford",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "Westwoods – Guilford Land Trust",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-17",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NNjJ2AW"
   },
   {
     "chapterId": "0015000001Sg06DAAR",
@@ -12807,7 +12454,7 @@
     "name": "Nature Focused Moonrise Winter Solstice Hike on Bald Rock Mountain, Lincolnville",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-01",
     "registrationType": "Application",
     "secondaryType": "Nature Walks",
@@ -13114,7 +12761,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-21",
     "startTime": "9:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -13419,38 +13066,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NR3l2AG"
-  },
-  {
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.65,
-      "lon": -75.63
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NR5N2AW",
-    "leaders": [
-      "Joseph Nanfara"
-    ],
-    "location": {
-      "city": "Schnecksville",
-      "country": "United States",
-      "state": "PA"
-    },
-    "name": "Trexler Nature Preserve Border Trail-4.1 miles",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-17",
-    "startTime": "10:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NR5N2AW"
   },
   {
     "chapterId": "0015000001Sg061AAB",
@@ -13923,7 +13538,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-10",
     "startTime": "9:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Backcountry",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -14024,69 +13639,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NRuz2AG"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.34,
-      "lon": -71.88
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NRzp2AG",
-    "leaders": [
-      "June Powell"
-    ],
-    "location": {
-      "city": "Stonington",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "Barn Island, Stonington (C3D, easy)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-12-17",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NRzp2AG"
-  },
-  {
-    "chapterId": "0015000001Sg064AAB",
-    "coords": {
-      "lat": 41.14,
-      "lon": -73.91
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2027-01-13",
-    "id": "a5UVX000001NS1R2AW",
-    "leaders": [
-      "Anastasia Tavarez"
-    ],
-    "location": {
-      "city": "Valley Cottage",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Hook Mountain Out-and-Back! 7.93 miles (Vigorous)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2027-01-13",
-    "startTime": "8:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NS1R2AW"
   },
   {
     "audience": "Adults",
@@ -14346,7 +13898,7 @@
     "name": "LET'S HIKE PLAISTOW TOWN FOREST AND CHAMBERS-FILA TOWN FOREST/PLAISTOW-HAMPSTEAD NH",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-12",
     "registrationType": "Registration",
     "startDate": "2026-12-18",
@@ -15772,7 +15324,7 @@
     "name": "North and South Doublehead Mountains (52 WAV)",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-17",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-11",
     "registrationType": "Application",
     "startDate": "2026-12-20",
@@ -15847,6 +15399,42 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NVs92AG"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.15,
+      "lon": -71.19
+    },
+    "costs": [
+      15
+    ],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001NVtl2AG",
+    "keywords": "BCMC, Ice Climbing, AMC Boston Climbers",
+    "leaders": [
+      "Jordan Brauer"
+    ],
+    "location": {
+      "city": "Jackson",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "[BCMC] 2027 Ice Season January Jumpstart Community Weekend - AMC Boston Climbers",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Climbing & Mountaineering",
+    "startDate": "2027-01-08",
+    "startTime": "7:00 PM",
+    "status": "Published",
+    "subType": "Lodges, Huts, Camps, Cabins, & Campsites",
+    "timeZone": "US EST",
+    "type": "Camping",
+    "url": "/s/oc-activity/a5UVX000001NVtl2AG"
   },
   {
     "audience": "Adults",
@@ -16320,7 +15908,7 @@
       "country": "United States",
       "state": "NY"
     },
-    "name": "Route 106 White Bar trail 9 a.m. (Vigorous)",
+    "name": "CANCELLED: Route 106 White Bar trail 9 a.m. (Vigorous)",
     "program": "Volunteer Led",
     "registration": "open",
     "registrationType": "Registration",
@@ -16754,38 +16342,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NXab2AG"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.72,
-      "lon": -73.21
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NXcD2AW",
-    "leaders": [
-      "Joanna Miller"
-    ],
-    "location": {
-      "city": "Litchfield",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "Easy/moderate hike at White Memorial, Litchfield",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-17",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NXcD2AW"
   },
   {
     "audience": "20’s & 30’s",
@@ -17338,38 +16894,6 @@
     "url": "/s/oc-activity/a5UVX000001NYQD2A4"
   },
   {
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.26,
-      "lon": -73.53
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-17",
-    "id": "a5UVX000001NYRp2AO",
-    "keywords": "Leon Levy, South Salem, McCarthy",
-    "leaders": [
-      "Bill McCarthy"
-    ],
-    "location": {
-      "city": "South Salem",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Leon Levy Preserve, South Salem, NY  EASY/MODERATE",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-12-17",
-    "startTime": "10:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NYRp2AO"
-  },
-  {
     "chapterId": "0015000001Sg060AAB",
     "coords": {
       "lat": 44.03,
@@ -17494,6 +17018,42 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NYZt2AO"
+  },
+  {
+    "audience": "Families",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.22,
+      "lon": -71.12
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-18",
+    "id": "a5UVX000001NYbV2AW",
+    "keywords": "fo_event",
+    "leaders": [
+      "Jaime Itani"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Family Hike to Eliot Tower in Blue Hills!",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-15",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-01",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-18",
+    "startTime": "12:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NYbV2AW"
   },
   {
     "audience": "Families",
@@ -18542,6 +18102,40 @@
     "url": "/s/oc-activity/a5UVX000001NaF72AK"
   },
   {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-06",
+    "id": "a5UVX000001NaTd2AK",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitors Center, Netherlands, Belgium, Biking, Bike Trip, Bike",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: The Netherlands & Belgium",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-01-06",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001NaTd2AK"
+  },
+  {
     "chapterId": "0015000001Sg060AAB",
     "coords": {
       "lat": 43.19,
@@ -18605,5 +18199,439 @@
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
     "url": "/s/oc-activity/a5UVX000001NaWr2AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.72,
+      "lon": -72.44
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-19",
+    "id": "a5UVX000001Naa52AC",
+    "leaders": [
+      "Jeffrey Phelon"
+    ],
+    "location": {
+      "city": "Hebron",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Gay City to Pine Ledge, Hebron, Moderate",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Trail Work",
+    "startDate": "2026-12-19",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Naa52AC"
+  },
+  {
+    "chapterId": "001UN00000bpnMdYAI",
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-14",
+    "id": "a5UVX000001NagX2AS",
+    "keywords": "Community Engagement, Inclusion, Working Group, Diversity, Equity, Culture, Policy, Practice",
+    "leaders": [
+      "Kurell Julien"
+    ],
+    "location": {
+      "country": "United States"
+    },
+    "name": "Volunteer Inclusion Working Group | Information & Engagement Session",
+    "program": "Volunteer Opportunity",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Outdoor Learning Experience;Social;Volunteer Opportunities",
+    "startDate": "2027-01-14",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Committee Work",
+    "timeZone": "US EST",
+    "type": "Volunteer Opportunities",
+    "url": "/s/oc-activity/a5UVX000001NagX2AS"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-13",
+    "id": "a5UVX000001Nai92AC",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, Greenland, sailing, skiing, trekking, alpine ski-touring",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Greenland",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-01-13",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001Nai92AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-20",
+    "id": "a5UVX000001Najl2AC",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, turkey",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Turkey",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-01-20",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001Najl2AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-27",
+    "id": "a5UVX000001NalN2AS",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, New Zealand",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: New Zealand",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-01-27",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001NalN2AS"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-02-03",
+    "id": "a5UVX000001Namz2AC",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, swimming",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: England",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-02-03",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001Namz2AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-02-10",
+    "id": "a5UVX000001Naob2AC",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, hiking",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Chile and Argentina",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-02-10",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001Naob2AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-02-17",
+    "id": "a5UVX000001NaqD2AS",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, Nova Scotia, biking, skiing",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Nova Scotia",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-02-17",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001NaqD2AS"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-02-24",
+    "id": "a5UVX000001Narp2AC",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, Peru",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Peru",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-02-24",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001Narp2AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-03-03",
+    "id": "a5UVX000001NatR2AS",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, Faroe Islands",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Faroe Islands",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-03-03",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001NatR2AS"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-03-10",
+    "id": "a5UVX000001Nav32AC",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, Spain, hiking",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Spain",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-03-10",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001Nav32AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-03-17",
+    "id": "a5UVX000001Nawf2AC",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, Austria",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Austria",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-03-17",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001Nawf2AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;Educators;Families",
+    "chapterId": "001VX00000utYFKYA2",
+    "coords": {
+      "lat": 44.26,
+      "lon": -71.25
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-03-24",
+    "id": "a5UVX000001NayH2AS",
+    "keywords": "International, Dinner, International Dinner, International Dinners, Pinkham, New Hampshire, Pinkham Notch, Pinkham Notch Visitor Center, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan",
+    "leaders": [
+      "AMC Naturalist"
+    ],
+    "location": {
+      "city": "Gorham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "International Adventure Dinner: Kazakhstan and 4 more stans",
+    "program": "Adventure Travel",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Adventure Travel",
+    "startDate": "2027-03-24",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Evening Programs",
+    "timeZone": "US EST",
+    "type": "Evening Programs",
+    "url": "/s/oc-activity/a5UVX000001NayH2AS"
   }
 ]
