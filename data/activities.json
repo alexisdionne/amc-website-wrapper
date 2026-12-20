@@ -3926,7 +3926,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-09",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4753,41 +4753,6 @@
   },
   {
     "audience": "Adults",
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.84,
-      "lon": -72.11
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2027-01-01",
-    "id": "a5UVX000001M64b2AC",
-    "keywords": "WHP",
-    "leaders": [
-      "Stephen Duly"
-    ],
-    "location": {
-      "city": "Jaffrey",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "WHP: New Year's Day on Mount Monadnock",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-29",
-    "registration": "open",
-    "registrationOpenDate": "2026-11-29",
-    "registrationType": "Application",
-    "startDate": "2027-01-01",
-    "startTime": "All Day",
-    "status": "Waitlist",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001M64b2AC"
-  },
-  {
-    "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "costs": [],
     "difficulty": 5,
@@ -5295,7 +5260,7 @@
     "name": "SEM Winter Hike & Learn #3",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-20",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-28",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -6844,7 +6809,7 @@
     "name": "Explore Your Inner Winter Hiker: Mt. Cardigan (Track II)",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-10",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-20",
     "registrationType": "Application",
     "startDate": "2027-01-16",
@@ -8937,7 +8902,7 @@
     "name": "Explore Your Inner Winter Hiker Track 1:  Wachusett Full Moon Night Hike",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-17",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-20",
     "registrationType": "Application",
     "secondaryType": "Snowshoeing",
@@ -9369,7 +9334,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
     "startDate": "2026-12-21",
     "startTime": "3:45 PM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -9635,7 +9600,7 @@
     "name": "Audubon to Wachusett hike",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-21",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-20",
     "registrationType": "Application",
     "startDate": "2027-01-24",
@@ -9869,7 +9834,7 @@
     "name": "Fitness Hike - Borderland State Park",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-20",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-11",
     "registrationType": "Registration",
     "startDate": "2026-12-22",
@@ -11353,7 +11318,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-23",
     "startTime": "7:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12189,12 +12154,12 @@
     "name": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #1",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-20",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-02",
     "registrationType": "Application",
     "startDate": "2026-12-22",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12260,7 +12225,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-21",
     "startTime": "9:30 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -13729,6 +13694,40 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NTWz2AO"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.08,
+      "lon": -71.49
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2027-02-13",
+    "id": "a5UVX000001NTaD2AW",
+    "leaders": [
+      "Keith Watling"
+    ],
+    "location": {
+      "city": "Lincoln",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Winter Hike to the Hancocks",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-08",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-03",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-02-13",
+    "startTime": "8:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NTaD2AW"
   },
   {
     "audience": "Adults",
@@ -15456,6 +15455,38 @@
     "audience": "Adults",
     "chapterId": "0015000001Sg061AAB",
     "coords": {
+      "lat": 43.19,
+      "lon": -71.57
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2027-01-30",
+    "id": "a5UVX000001NXU92AO",
+    "leaders": [
+      "Judith Watson"
+    ],
+    "location": {
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Winter Two for One: Pierce & Eisenhower",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-30",
+    "startTime": "8:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NXU92AO"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
       "lat": 44.37,
       "lon": -71.31
     },
@@ -16839,6 +16870,39 @@
     "url": "/s/oc-activity/a5UVX000001NZJ32AO"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.99,
+      "lon": -71.37
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-17",
+    "id": "a5UVX000001NZKf2AO",
+    "leaders": [
+      "Stephen Conlin"
+    ],
+    "location": {
+      "city": "Albany",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "WBP:  Winter Backpack to Potash Mountain",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Backpacking",
+    "startDate": "2027-01-16",
+    "startTime": "11:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NZKf2AO"
+  },
+  {
     "audience": "20’s & 30’s;55+;Adults;Educators;Families",
     "chapterId": "001VX00000utYFKYA2",
     "coords": {
@@ -17783,6 +17847,71 @@
     "url": "/s/oc-activity/a5UVX000001NayH2AS"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.99,
+      "lon": -71.37
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-02-28",
+    "id": "a5UVX000001Nb6L2AS",
+    "leaders": [
+      "Stephen Conlin"
+    ],
+    "location": {
+      "city": "Albany",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "WBP: Winter Backpack to Hedgehog Mountain",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Backpacking",
+    "startDate": "2027-02-27",
+    "startTime": "12:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nb6L2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.11,
+      "lon": -71.09
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-03",
+    "id": "a5UVX000001Nb7x2AC",
+    "leaders": [
+      "Deb Conrady"
+    ],
+    "location": {
+      "city": "Chatham",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Winter Hike to Kearsarge North (52WAV)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-03",
+    "startTime": "8:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nb7x2AC"
+  },
+  {
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 41.75,
@@ -18053,6 +18182,39 @@
     "url": "/s/oc-activity/a5UVX000001NbUX2A0"
   },
   {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.94,
+      "lon": -71.51
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-03",
+    "id": "a5UVX000001NbW92AK",
+    "leaders": [
+      "Christopher Dallmus"
+    ],
+    "location": {
+      "city": "Waterville Valley",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "A 52WAV Twofer: Jennings Peak & Sandwich Dome on a Wednesday",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-31",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-09",
+    "registrationType": "Application",
+    "startDate": "2027-02-03",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NbW92AK"
+  },
+  {
     "audience": "Adults",
     "chapterId": "0015000001Sg061AAB",
     "coords": {
@@ -18216,6 +18378,105 @@
     "url": "/s/oc-activity/a5UVX000001Nc7F2AS"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.06,
+      "lon": -71.59
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001NcC52AK",
+    "leaders": [
+      "Stephen Conlin"
+    ],
+    "location": {
+      "city": "Lincoln",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "WBP:  Introductory Winter Backpack to Franconia Falls Tentsite",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Backpacking",
+    "startDate": "2027-01-09",
+    "startTime": "12:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcC52AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.04,
+      "lon": -71.52
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-21",
+    "id": "a5UVX000001NcDh2AK",
+    "leaders": [
+      "Cezanne Cartier"
+    ],
+    "location": {
+      "city": "Lincoln",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "WBP:  Winter Backpack to the Hancocks",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Backpacking",
+    "startDate": "2027-02-20",
+    "startTime": "8:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcDh2AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.99,
+      "lon": -71.2
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-03-14",
+    "id": "a5UVX000001NcFJ2A0",
+    "leaders": [
+      "Stephen Conlin"
+    ],
+    "location": {
+      "city": "Albany",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "WBP:  Winter Backpack to South Moat Mountain",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Backpacking",
+    "startDate": "2027-03-13",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcFJ2A0"
+  },
+  {
     "chapterId": "0015000001Sg06BAAR",
     "coords": {
       "lat": 40.69,
@@ -18312,5 +18573,289 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NcOz2AK"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.2,
+      "lon": -75.79
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-03",
+    "id": "a5UVX000001NcQb2AK",
+    "keywords": "hiking, French Creek",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Elverson",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "French Creek Sunday Morning 10 at 10 Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-03",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcQb2AK"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.13,
+      "lon": -75.48
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-11",
+    "id": "a5UVX000001NcQc2AK",
+    "keywords": "hiking, walks, dog walk, Phoenixville",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Phoenixville",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Monday Evening Hike in Phoenixville",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-11",
+    "startTime": "6:30 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcQc2AK"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.2,
+      "lon": -75.79
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001NcSD2A0",
+    "keywords": "hiking, French Creek",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Elverson",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "French Creek Sunday Morning 10 at 10 Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-10",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcSD2A0"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.2,
+      "lon": -75.79
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-24",
+    "id": "a5UVX000001NcVR2A0",
+    "keywords": "hiking, French Creek",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Elverson",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "French Creek Sunday Morning 10 at 10 Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-24",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcVR2A0"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.2,
+      "lon": -75.79
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-31",
+    "id": "a5UVX000001NcX32AK",
+    "keywords": "hiking, French Creek",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Elverson",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "French Creek Sunday Morning 10 at 10 Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-31",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcX32AK"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.13,
+      "lon": -75.48
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-04",
+    "id": "a5UVX000001NcYf2AK",
+    "keywords": "hiking, walks, dog walk, Phoenixville",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Phoenixville",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Monday Evening Hike in Phoenixville",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-04",
+    "startTime": "6:30 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcYf2AK"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.13,
+      "lon": -75.48
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-18",
+    "id": "a5UVX000001NcaH2AS",
+    "keywords": "hiking, walks, dog walk, Phoenixville",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Phoenixville",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Monday Evening Hike in Phoenixville",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-18",
+    "startTime": "6:30 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcaH2AS"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.13,
+      "lon": -75.48
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-25",
+    "id": "a5UVX000001Ncbt2AC",
+    "keywords": "hiking, walks, dog walk, Phoenixville",
+    "leaders": [
+      "Jay Gross"
+    ],
+    "location": {
+      "city": "Phoenixville",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Monday Evening Hike in Phoenixville",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-25",
+    "startTime": "6:30 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Ncbt2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg064AAB",
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-22",
+    "id": "a5UVX000001Ncgj2AC",
+    "leaders": [
+      "David Lamb"
+    ],
+    "location": {
+      "city": "Queens, NY",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "SCENIC PARKS, MANSIONS AND BAKERIES ON URBAN HIKE IN ASTORIA, QUEENS (MODERATE)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-22",
+    "startTime": "12:30 PM",
+    "status": "Published",
+    "subType": "Local Walks",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Ncgj2AC"
   }
 ]
