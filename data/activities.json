@@ -1761,7 +1761,7 @@
     "secondaryType": "Adventure Travel",
     "startDate": "2027-09-07",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Adventure Travel",
     "timeZone": "US EST",
     "type": "Adventure Travel",
@@ -2592,7 +2592,7 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2027-01-29",
     "startTime": "3:30 PM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Cross Country",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -3522,7 +3522,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-01",
     "startTime": "8:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6607,7 +6607,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-16",
     "startTime": "7:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6710,7 +6710,7 @@
     "registrationType": "Registration",
     "startDate": "2027-01-10",
     "startTime": "8:30 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Backcountry",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -8839,7 +8839,7 @@
     "costs": [],
     "difficulty": 3,
     "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-24",
+    "endDate": "2026-12-31",
     "id": "a5UVX000001NEJR2A4",
     "keywords": "Hiking; moderate pace; flat",
     "leaders": [
@@ -8850,15 +8850,15 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "THURSDAY MORNING - BLUE HILLS LOWLAND HIKE!",
+    "name": "NEW YEAR'S EVE DAY HIKE - BLUE HILLS WITHOUT THE HILLS!",
     "program": "Volunteer Led",
-    "registerByDate": "2026-12-22",
+    "registerByDate": "2026-12-29",
     "registration": "open",
     "registrationOpenDate": "2026-12-01",
     "registrationType": "Registration",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-24",
-    "startTime": "10:00 AM",
+    "startDate": "2026-12-31",
+    "startTime": "9:45 AM",
     "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
@@ -11185,7 +11185,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-30",
     "startTime": "8:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11280,7 +11280,7 @@
     "secondaryType": "Camping",
     "startDate": "2027-01-22",
     "startTime": "1:30 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Backpacking",
     "timeZone": "US EST",
     "type": "Backpacking",
@@ -13642,7 +13642,7 @@
     "name": "Pike Glades- GBA",
     "program": "Volunteer Led",
     "registerByDate": "2027-02-18",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-21",
     "registrationType": "Application",
     "secondaryType": "Skiing",
@@ -14524,7 +14524,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-26",
     "startTime": "9:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15170,7 +15170,7 @@
     "name": "LET'S HIKE CRANE POND WILDLIFE MANAGEMENT AREA/GROVELAND-WEST NEWBURY MA",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-28",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-21",
     "registrationType": "Registration",
     "startDate": "2026-12-29",
@@ -17381,7 +17381,7 @@
     "secondaryType": "Backpacking",
     "startDate": "2027-02-27",
     "startTime": "12:00 PM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -17721,39 +17721,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NbW92AK"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.44,
-      "lon": -71.09
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-25",
-    "id": "a5UVX000001NbmH2AS",
-    "leaders": [
-      "Thurman Smith"
-    ],
-    "location": {
-      "city": "Medford",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Explore the High Reservoir Section of the Fells",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-25",
-    "startTime": "1:30 PM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NbmH2AS"
   },
   {
     "chapterId": "0015000001Sg061AAB",
@@ -18466,5 +18433,161 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NcyT2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.3,
+      "lon": -74.87
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-23",
+    "id": "a5UVX000001Nd892AC",
+    "leaders": [
+      "Jerry Taylor"
+    ],
+    "location": {
+      "city": "Washington Crossing",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Washington Crossing Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-23",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nd892AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.08,
+      "lon": -74.19
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2026-12-26",
+    "id": "a5UVX000001Nd9l2AC",
+    "leaders": [
+      "Richard Siegelman"
+    ],
+    "location": {
+      "city": "Mahwah",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "Ramapo Reservation (Vigorous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2026-12-26",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nd9l2AC"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.57,
+      "lon": -75.09
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-30",
+    "id": "a5UVX000001NdGD2A0",
+    "leaders": [
+      "Greg Bernet"
+    ],
+    "location": {
+      "city": "Milford",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "Milford to Frenchtown",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-30",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NdGD2A0"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.44,
+      "lon": -71.09
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-26",
+    "id": "a5UVX000001NdHp2AK",
+    "leaders": [
+      "Thurman Smith"
+    ],
+    "location": {
+      "city": "Medford",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Explore the High Reservoir Section of the Fells",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-26",
+    "startTime": "1:30 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NdHp2AK"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2026-12-26",
+    "id": "a5UVX000001NdPt2AK",
+    "leaders": [
+      "Joseph Nigro"
+    ],
+    "location": {
+      "city": "Cold Springs",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "8-10 Mile Cold Spring Hike (Vigorous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-26",
+    "startTime": "9:15 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NdPt2AK"
   }
 ]
