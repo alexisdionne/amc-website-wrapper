@@ -4197,8 +4197,8 @@
     },
     "name": "Explore Your Inner Winter Hiker (Track II): Mt. Monadnock Pre-Hike and Winter Upcountry Leader Training",
     "program": "Volunteer Led",
-    "registerByDate": "2026-12-27",
-    "registration": "open",
+    "registerByDate": "2026-12-22",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-15",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
@@ -4797,7 +4797,7 @@
     "secondaryType": "Climbing & Mountaineering",
     "startDate": "2027-01-08",
     "startTime": "5:45 PM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Ice",
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
@@ -6810,7 +6810,7 @@
     "registrationType": "Application",
     "startDate": "2026-12-28",
     "startTime": "All Day",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11766,38 +11766,6 @@
     "url": "/s/oc-activity/a5UVX000001NQqr2AG"
   },
   {
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.3,
-      "lon": -74.86
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-25",
-    "id": "a5UVX000001NR0X2AW",
-    "leaders": [
-      "Dave Hoke"
-    ],
-    "location": {
-      "city": "Pennington",
-      "country": "United States",
-      "state": "NJ"
-    },
-    "name": "Washington Crossing State Park NJ, 5-6 MILES hike (reenactment of George Washington Crossing Delaware after hike)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-25",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NR0X2AW"
-  },
-  {
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 44.02,
@@ -11887,7 +11855,7 @@
     },
     "name": "Winter Trail Trace the Blue Hills - W3TT",
     "program": "Volunteer Led",
-    "registerByDate": "2026-12-21",
+    "registerByDate": "2026-12-22",
     "registration": "closed",
     "registrationOpenDate": "2026-12-06",
     "registrationType": "Application",
@@ -12131,7 +12099,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-23",
     "startTime": "8:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -13985,7 +13953,7 @@
     "name": "Fitness Hike – Adams Farm",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-03",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-22",
     "registrationType": "Registration",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -14120,7 +14088,7 @@
     "name": "Explore Your Inner Winter Hiker (Track 1) - Callahan State Park",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-22",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-11",
     "registrationType": "Application",
     "startDate": "2026-12-26",
@@ -15359,7 +15327,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-12",
     "startTime": "9:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18068,6 +18036,72 @@
     "url": "/s/oc-activity/a5UVX000001Ncgj2AC"
   },
   {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg05xAAB",
+    "coords": {
+      "lat": 42.54,
+      "lon": -72.61
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2026-12-29",
+    "id": "a5UVX000001NcqP2AS",
+    "leaders": [
+      "Ethan Guertin"
+    ],
+    "location": {
+      "city": "Deerfield",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "(20s/30s/40s) Weekly Winter Social - Board Game Night!",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Social",
+    "startDate": "2026-12-29",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NcqP2AS"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg05xAAB",
+    "coords": {
+      "lat": 42.6,
+      "lon": -72.56
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-07",
+    "id": "a5UVX000001Ncs12AC",
+    "leaders": [
+      "Ethan Guertin"
+    ],
+    "location": {
+      "city": "Montague",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "(20s/30s/40s) Weekly Winter Social - Board Game Night! Highlights",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Social",
+    "startDate": "2027-01-07",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Ncs12AC"
+  },
+  {
     "audience": "Adults",
     "chapterId": "0015000001Sg05zAAB",
     "coords": {
@@ -18563,5 +18597,133 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NdjF2AS"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.31,
+      "lon": -73.84
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-06-27",
+    "id": "a5UVX000001Ndph2AC",
+    "keywords": "nomeetup",
+    "leaders": [
+      "Lisa Najavits"
+    ],
+    "location": {
+      "city": "Amherst",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Amherst weekend biking: historic towns, farmlands, quiet country roads (and games!)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Social",
+    "startDate": "2027-06-25",
+    "startTime": "4:00 PM",
+    "status": "Published",
+    "subType": "Road",
+    "timeZone": "US EST",
+    "type": "Biking",
+    "url": "/s/oc-activity/a5UVX000001Ndph2AC"
+  },
+  {
+    "audience": "Families",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.4,
+      "lon": -72.01
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-01",
+    "id": "a5UVX000001NdrJ2AS",
+    "leaders": [
+      "Corey Mott"
+    ],
+    "location": {
+      "city": "Ledyard",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Family Hike - Avery Preserve and Candlewood Ridge Groton (Easy)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-01",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NdrJ2AS"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.8,
+      "lon": -74.79
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-07",
+    "id": "a5UVX000001Ndxl2AC",
+    "leaders": [
+      "Theresa Berntsen"
+    ],
+    "location": {
+      "city": "Washington Township",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "Hiking Schooley's Mountain Park - Long Valley, NJ",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-07",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Ndxl2AC"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.09,
+      "lon": -75.45
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-02",
+    "id": "a5UVX000001Ne2b2AC",
+    "leaders": [
+      "Sue Auyeung"
+    ],
+    "location": {
+      "city": "King of Prussia",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Valley Forge Saturday Afternoon Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-02",
+    "startTime": "1:00 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Ne2b2AC"
   }
 ]
