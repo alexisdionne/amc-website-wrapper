@@ -10585,7 +10585,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-23",
     "startTime": "7:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11759,7 +11759,7 @@
     "name": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #4",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-10",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Application",
     "startDate": "2027-01-12",
@@ -14174,7 +14174,7 @@
     "name": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #4",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-10",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Application",
     "startDate": "2027-01-12",
@@ -14274,7 +14274,7 @@
     "name": "A hidden mountain, Mt Randolph hike",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-30",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -14309,7 +14309,7 @@
     "name": "On the Franconia Ridge in February",
     "program": "Volunteer Led",
     "registerByDate": "2027-02-06",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Application",
     "startDate": "2027-02-06",
@@ -14970,6 +14970,39 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NYd72AG"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.9,
+      "lon": -71.99
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-23",
+    "id": "a5UVX000001NYlB2AW",
+    "leaders": [
+      "Christopher Dallmus"
+    ],
+    "location": {
+      "city": "Orford",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Mt. Cube on a Tuesday",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-19",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-20",
+    "registrationType": "Application",
+    "startDate": "2027-02-23",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NYlB2AW"
   },
   {
     "audience": "Families",
@@ -15892,7 +15925,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-08",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15981,7 +16014,7 @@
     "name": "Boston Ski - Craftsbury Cross Country.  29-31 January 2027",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-13",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Registration",
     "startDate": "2027-01-29",
@@ -16952,7 +16985,7 @@
     "name": "Boston Ski - Craftsbury VT Cross Country Ski Weekend February",
     "program": "Volunteer Led",
     "registerByDate": "2027-02-08",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Registration",
     "startDate": "2027-02-26",
@@ -17931,6 +17964,41 @@
     "url": "/s/oc-activity/a5UVX000001NdPt2AK"
   },
   {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 43.64,
+      "lon": -72.77
+    },
+    "costs": [
+      310
+    ],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-02-15",
+    "id": "a5UVX000001NdUj2AK",
+    "keywords": "Skiing Ski Young Member",
+    "leaders": [
+      "John Power"
+    ],
+    "location": {
+      "city": "Killington",
+      "country": "United States",
+      "state": "VT"
+    },
+    "name": "20's 30's Killington Winter Weekend 2027",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Skiing",
+    "startDate": "2027-02-12",
+    "startTime": "5:00 PM",
+    "status": "Published",
+    "subType": "Local Socials",
+    "timeZone": "US EST",
+    "type": "Social",
+    "url": "/s/oc-activity/a5UVX000001NdUj2AK"
+  },
+  {
     "chapterId": "0015000001Sg05zAAB",
     "costs": [],
     "difficulty": 3,
@@ -18319,7 +18387,7 @@
     "name": "W3TT - Winter Trail Trace the Blue Hills 3 hour hike",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-28",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Application",
     "startDate": "2026-12-30",
@@ -18389,6 +18457,38 @@
     "url": "/s/oc-activity/a5UVX000001Ne7R2AS"
   },
   {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.32,
+      "lon": -71.64
+    },
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-20",
+    "id": "a5UVX000001NfUv2AK",
+    "leaders": [
+      "Joe Massery"
+    ],
+    "location": {
+      "city": "Northborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "3rd Wednesday Social/Potluck/Speaker:  Wachusett & Sudbury Watersheds",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Backpacking;Biking;Camping;Conservation;Fishing;Hiking, Local Walks, & Trail Running;Outdoor Learning Experience;Paddling;Snowshoeing;Social;Evening Programs;Nature Walks",
+    "startDate": "2027-01-20",
+    "startTime": "6:30 PM",
+    "status": "Published",
+    "subType": "Local Socials",
+    "timeZone": "US EST",
+    "type": "Social",
+    "url": "/s/oc-activity/a5UVX000001NfUv2AK"
+  },
+  {
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 42.68,
@@ -18418,6 +18518,38 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Ngvd2AC"
+  },
+  {
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.27,
+      "lon": -72.7
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-01",
+    "id": "a5UVX000001NhgP2AS",
+    "keywords": "Westwoods",
+    "leaders": [
+      "Janet Kipphut Ainsworth"
+    ],
+    "location": {
+      "city": "Guilford",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "New Year's Day hike in Guilford",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-01",
+    "startTime": "11:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NhgP2AS"
   },
   {
     "chapterId": "0015000001Sg05zAAB",
@@ -18452,5 +18584,204 @@
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
     "url": "/s/oc-activity/a5UVX000001NiML2A0"
+  },
+  {
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.09
+    },
+    "costs": [
+      190
+    ],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-06-20",
+    "id": "a5UVX000001Nk4n2AC",
+    "keywords": "Map, Compass, Skills, Advanced",
+    "leaders": [
+      "Jonah Sakwa-Novak"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Map and Compass Skills Training. Novice to Wilderness navigator",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-06-19",
+    "startTime": "8:30 AM",
+    "status": "Published",
+    "subType": "Outdoor Learning Experience",
+    "timeZone": "US EST",
+    "type": "Outdoor Learning Experience",
+    "url": "/s/oc-activity/a5UVX000001Nk4n2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.1
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-02-23",
+    "id": "a5UVX000001Nk6R2AS",
+    "keywords": "conditioning winter blue hills",
+    "leaders": [
+      "Brian Gollub"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #10",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-20",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-02-03",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-02-23",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nk6R2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.1
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-03-09",
+    "id": "a5UVX000001Nk812AC",
+    "keywords": "winter blue hills conditioning",
+    "leaders": [
+      "Brian Gollub"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #12",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-03-06",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-02-16",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-03-09",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nk812AC"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.64,
+      "lon": -75.38
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-01-12",
+    "id": "a5UVX000001NkG52AK",
+    "leaders": [
+      "Adrian Noble"
+    ],
+    "location": {
+      "city": "Bethlehem",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Monocacy Trail hike and Bach At Noon Concert.",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Nature & Arts",
+    "startDate": "2027-01-12",
+    "startTime": "10:30 AM",
+    "status": "Published",
+    "subType": "Local Walks",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NkG52AK"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2026-12-27",
+    "id": "a5UVX000001Nkj72AC",
+    "keywords": "urban walks, Phone Photography, Social gathering",
+    "leaders": [
+      "Rebeca Galbinski"
+    ],
+    "location": {
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Holiday Phone Photo Walk: From Grand Central to the Vessel",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2026-12-27",
+    "startTime": "12:45 PM",
+    "status": "Published",
+    "subType": "Local Walks",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nkj72AC"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 40.76,
+      "lon": -73.99
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-09",
+    "id": "a5UVX000001Nl0r2AC",
+    "keywords": "Concrete to Trails, NYGrowth, C2T, AMC NYC, hike, nature, walk, bus, public transit, mass transit, public transportation, train",
+    "leaders": [
+      "Mari Ishihara"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Public Transportation Hike : Indian Hill Loop (Moderate)",
+    "program": "Staff Activities",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-09",
+    "startTime": "8:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nl0r2AC"
   }
 ]
