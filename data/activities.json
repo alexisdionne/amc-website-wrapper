@@ -2956,7 +2956,7 @@
     "secondaryType": "Skiing",
     "startDate": "2027-01-03",
     "startTime": "9:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Backcountry",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -10444,7 +10444,7 @@
     "name": "Ravenswood Park",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-07",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-24",
     "registrationType": "Application",
     "secondaryType": "Biking",
@@ -12194,7 +12194,7 @@
     "registrationType": "Registration",
     "startDate": "2027-01-02",
     "startTime": "2:30 PM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Backpacking",
     "timeZone": "US EST",
     "type": "Backpacking",
@@ -18428,6 +18428,72 @@
     "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
+      "lat": 44.11,
+      "lon": -72.97
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-19",
+    "id": "a5UVX000001Nl7J2AS",
+    "leaders": [
+      "Hiroko Hardebeck"
+    ],
+    "location": {
+      "city": "Lincoln",
+      "country": "United States",
+      "state": "VT"
+    },
+    "name": "Winter Hiking on Mt. Abraham, a Vermont 4,000-footer",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-15",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-03",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-19",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nl7J2AS"
+  },
+  {
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.41,
+      "lon": -71.38
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001Nlld2AC",
+    "leaders": [
+      "Sandra Alisch"
+    ],
+    "location": {
+      "city": "Monument Beach (Bourne)",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Cape Hikes - Monks Park/Little Bay Conservation - Monument Beach, Bourne, MA",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-10",
+    "startTime": "12:45 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nlld2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
       "lat": 42.21,
       "lon": -71.09
     },
@@ -18455,5 +18521,71 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nlor2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.36,
+      "lon": -74.91
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2026-12-25",
+    "id": "a5UVX000001NlvJ2AS",
+    "leaders": [
+      "Annette Sheldon"
+    ],
+    "location": {
+      "city": "Lambertville",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "Rockhopper on a Cold Sunny Holiday",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-25",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NlvJ2AS"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.24,
+      "lon": -74.1
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-30",
+    "id": "a5UVX000001Nm8D2AS",
+    "keywords": "hiking, vigerous",
+    "leaders": [
+      "Rolande Hodel"
+    ],
+    "location": {
+      "city": "Tuxedo",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Lake Skannatati 7.5 miles 9:00 a.m. (Moderate)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-30",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nm8D2AS"
   }
 ]
