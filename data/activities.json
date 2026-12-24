@@ -3242,38 +3242,6 @@
     "costs": [],
     "difficulty": 1,
     "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001K7G52AK",
-    "leaders": [
-      "David Crocco"
-    ],
-    "location": {
-      "city": "Lebanon",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Gym Night at the Notch Climbing Gym in Lebanon NH",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Climbing & Mountaineering",
-    "startDate": "2026-12-23",
-    "startTime": "6:30 PM",
-    "status": "Published",
-    "subType": "Gym",
-    "timeZone": "US EST",
-    "type": "Climbing & Mountaineering",
-    "url": "/s/oc-activity/a5UVX000001K7G52AK"
-  },
-  {
-    "chapterId": "0015000001Sg060AAB",
-    "coords": {
-      "lat": 43.66,
-      "lon": -72.24
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
     "endDate": "2027-01-27",
     "id": "a5UVX000001K7Hh2AK",
     "leaders": [
@@ -3953,7 +3921,7 @@
     "name": "WHP: Mt Roberts",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-23",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-22",
     "registrationType": "Application",
     "startDate": "2026-12-27",
@@ -6501,7 +6469,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-16",
     "startTime": "7:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -8293,7 +8261,7 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2027-01-04",
     "startTime": "All Day",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -8761,7 +8729,7 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2027-01-14",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -8831,7 +8799,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
     "startDate": "2027-01-22",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Local Socials",
     "timeZone": "US EST",
     "type": "Social",
@@ -9372,38 +9340,6 @@
   },
   {
     "audience": "Adults",
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.55,
-      "lon": -75.48
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NIuv2AG",
-    "leaders": [
-      "Theresa Oravec"
-    ],
-    "location": {
-      "city": "Emmaus",
-      "country": "United States",
-      "state": "PA"
-    },
-    "name": "7 Mile Hike:  South Mountain Preserve, Emmaus",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-12-23",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NIuv2AG"
-  },
-  {
-    "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 42.05,
@@ -9436,42 +9372,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NIwX2AW"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg060AAB",
-    "coords": {
-      "lat": 44.24,
-      "lon": -71.63
-    },
-    "costs": [],
-    "difficulty": 6,
-    "difficultyLabel": "6 - Strenuous",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NJFt2AO",
-    "keywords": "Winter Galehead",
-    "leaders": [
-      "MJo McCarthy"
-    ],
-    "location": {
-      "city": "Bethlehem",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Galehead Mountain vs. December Mayhem",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-20",
-    "registration": "closed",
-    "registrationOpenDate": "2026-11-29",
-    "registrationType": "Application",
-    "secondaryType": "Snowshoeing",
-    "startDate": "2026-12-23",
-    "startTime": "7:30 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NJFt2AO"
   },
   {
     "chapterId": "0015000001Sg061AAB",
@@ -9635,7 +9535,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-02",
     "startTime": "8:30 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11316,7 +11216,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #2",
+    "name": "SEM Tuesday Regular Winter Hiking Series in the Blue Hills #2",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-27",
     "registration": "open",
@@ -11541,74 +11441,6 @@
     "costs": [],
     "difficulty": 5,
     "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NROj2AO",
-    "keywords": "Winter Trail Trace 4-Hour Series",
-    "leaders": [
-      "Bob Vogel"
-    ],
-    "location": {
-      "city": "Milton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Winter Trail Trace the Blue Hills - W4TT",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-21",
-    "registration": "closed",
-    "registrationOpenDate": "2026-12-06",
-    "registrationType": "Application",
-    "startDate": "2026-12-23",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NROj2AO"
-  },
-  {
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.24,
-      "lon": -71.1
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NRRx2AO",
-    "keywords": "Winter Trail Trace 3-Hour Series",
-    "leaders": [
-      "Bob Vogel"
-    ],
-    "location": {
-      "city": "Milton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Winter Trail Trace the Blue Hills - W3TT",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-22",
-    "registration": "closed",
-    "registrationOpenDate": "2026-12-06",
-    "registrationType": "Application",
-    "startDate": "2026-12-23",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NRRx2AO"
-  },
-  {
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.24,
-      "lon": -71.1
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
     "endDate": "2026-12-26",
     "id": "a5UVX000001NRTZ2A4",
     "keywords": "Winter Trail Trace 4-Hour Series",
@@ -11623,7 +11455,7 @@
     "name": "Winter Trail Trace the Blue Hills - W4TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-23",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-06",
     "registrationType": "Application",
     "startDate": "2026-12-26",
@@ -12272,40 +12104,6 @@
     "url": "/s/oc-activity/a5UVX000001NSfl2AG"
   },
   {
-    "audience": "20’s & 30’s;Adults",
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.79,
-      "lon": -71.87
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NShN2AW",
-    "keywords": "20s & 30s, Social, Connecticut, 20s and 30s, Hike",
-    "leaders": [
-      "Lee Thao"
-    ],
-    "location": {
-      "city": "Killingly",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "20s & 30s Cold Supermoon Hike at Old Furnace State Park",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Social",
-    "startDate": "2026-12-23",
-    "startTime": "6:30 PM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NShN2AW"
-  },
-  {
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 42.19,
@@ -12729,37 +12527,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NTbp2AG"
-  },
-  {
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.71,
-      "lon": -72.65
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NTgf2AG",
-    "leaders": [
-      "Dale Geslien"
-    ],
-    "location": {
-      "city": "Wethersfield",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "Wethersfield Heritage Walk",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-23",
-    "startTime": "10:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NTgf2AG"
   },
   {
     "chapterId": "0015000001Sg060AAB",
@@ -13439,38 +13206,6 @@
     "timeZone": "US EST",
     "type": "Skiing",
     "url": "/s/oc-activity/a5UVX000001NVKH2A4"
-  },
-  {
-    "audience": "20’s & 30’s",
-    "chapterId": "0015000001Sg065AAB",
-    "coords": {
-      "lat": 43.88,
-      "lon": -70.69
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NVNV2A4",
-    "leaders": [
-      "Andrew Metz"
-    ],
-    "location": {
-      "city": "Sebago",
-      "country": "United States",
-      "state": "ME"
-    },
-    "name": "(20s/30s) Douglas Mountain Hike",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-23",
-    "startTime": "2:00 PM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NVNV2A4"
   },
   {
     "audience": "20’s & 30’s",
@@ -14171,7 +13906,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #4",
+    "name": "SEM Tuesday Regular  Winter Hiking Series in the Blue Hills #4",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-10",
     "registration": "open",
@@ -14205,7 +13940,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #5",
+    "name": "SEM Tuesday Regular  Winter Hiking Series in the Blue Hills #5",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-17",
     "registration": "not-yet",
@@ -14896,7 +14631,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-12",
     "startTime": "9:30 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15811,38 +15546,6 @@
     "url": "/s/oc-activity/a5UVX000001NZkT2AW"
   },
   {
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.08,
-      "lon": -75.46
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NZnh2AG",
-    "leaders": [
-      "Doug Wilson"
-    ],
-    "location": {
-      "city": "Malvern",
-      "country": "United States",
-      "state": "PA"
-    },
-    "name": "Valley Forge Park Trail Maintenance",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Trail Work",
-    "startDate": "2026-12-23",
-    "startTime": "8:30 AM",
-    "status": "Published",
-    "subType": "Trail Work",
-    "timeZone": "US EST",
-    "type": "Trail Work",
-    "url": "/s/oc-activity/a5UVX000001NZnh2AG"
-  },
-  {
     "chapterId": "0015000001Sg061AAB",
     "costs": [],
     "difficulty": 1,
@@ -15958,38 +15661,6 @@
     "timeZone": "US EST",
     "type": "Skiing",
     "url": "/s/oc-activity/a5UVX000001Na0b2AC"
-  },
-  {
-    "chapterId": "0015000001Sg064AAB",
-    "coords": {
-      "lat": 41.3,
-      "lon": -74.03
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NaF72AK",
-    "keywords": "hiking, moderate",
-    "leaders": [
-      "Rolande Hodel"
-    ],
-    "location": {
-      "city": "Woodbury",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Anthony Wayne to Silvermine Lake 9:00 AM (Vigorous)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-23",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NaF72AK"
   },
   {
     "chapterId": "0015000001Sg061AAB",
@@ -17289,38 +16960,6 @@
     "url": "/s/oc-activity/a5UVX000001NcNN2A0"
   },
   {
-    "chapterId": "0015000001Sg066AAB",
-    "coords": {
-      "lat": 41.87,
-      "lon": -71.35
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NcOz2AK",
-    "keywords": "Walk Social Christmas",
-    "leaders": [
-      "Steven Harrington"
-    ],
-    "location": {
-      "city": "Pawtucket",
-      "country": "United States",
-      "state": "RI"
-    },
-    "name": "Walk/Social Slater Park, Pawtucket, Christmas Trees",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-23",
-    "startTime": "6:00 PM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NcOz2AK"
-  },
-  {
     "chapterId": "0015000001Sg06BAAR",
     "coords": {
       "lat": 40.2,
@@ -17777,38 +17416,6 @@
   },
   {
     "audience": "Adults",
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.3,
-      "lon": -74.87
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001Nd892AC",
-    "leaders": [
-      "Jerry Taylor"
-    ],
-    "location": {
-      "city": "Washington Crossing",
-      "country": "United States",
-      "state": "PA"
-    },
-    "name": "Washington Crossing Hike",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-12-23",
-    "startTime": "10:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001Nd892AC"
-  },
-  {
-    "audience": "Adults",
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 41.08,
@@ -17902,38 +17509,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NdHp2AK"
-  },
-  {
-    "chapterId": "0015000001Sg05zAAB",
-    "coords": {
-      "lat": 41.73,
-      "lon": -72.86
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-23",
-    "id": "a5UVX000001NdMf2AK",
-    "leaders": [
-      "Leo Pon"
-    ],
-    "location": {
-      "city": "Farmington",
-      "country": "United States",
-      "state": "CT"
-    },
-    "name": "Ride the Farmington River Trail, Farmington, CT (SO, FL/RL, RG, 10-12 mph) 20 miles",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Biking",
-    "startDate": "2026-12-23",
-    "startTime": "12:00 PM",
-    "status": "Published",
-    "subType": "Road",
-    "timeZone": "US EST",
-    "type": "Biking",
-    "url": "/s/oc-activity/a5UVX000001NdMf2AK"
   },
   {
     "chapterId": "0015000001Sg064AAB",
@@ -18752,6 +18327,39 @@
     "url": "/s/oc-activity/a5UVX000001Nkj72AC"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.1
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-26",
+    "id": "a5UVX000001NkzF2AS",
+    "keywords": "Blue Hills, Boston, AMC, hike",
+    "leaders": [
+      "Marc Hurwitz"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Blue Hills \"Peak Bagging\" Hike, Blue Hills Reservation, Milton/Canton",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-26",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NkzF2AS"
+  },
+  {
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 40.76,
@@ -18783,5 +18391,69 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nl0r2AC"
+  },
+  {
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.46,
+      "lon": -72.66
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2026-12-26",
+    "id": "a5UVX000001Nl452AC",
+    "keywords": "Kennedy, Durham CT, Coginchaug Cave",
+    "leaders": [
+      "Patrick Kennedy"
+    ],
+    "location": {
+      "city": "Durham",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Coginchaug Cave (Durham) (C3C) (Easy)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2026-12-26",
+    "startTime": "11:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nl452AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.09
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-26",
+    "id": "a5UVX000001Nlor2AC",
+    "leaders": [
+      "Janet Harris"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "SEM Tuesday Regular  Winter Hiking Series in the Blue Hills #6",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-26",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nlor2AC"
   }
 ]
