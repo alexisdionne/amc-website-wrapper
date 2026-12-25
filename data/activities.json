@@ -4536,7 +4536,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
     "startDate": "2027-01-09",
     "startTime": "7:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7077,7 +7077,7 @@
     "name": "20s and 30s Blue Hills Moderate Hike #5 Finale!",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-25",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-08",
     "registrationType": "Application",
     "startDate": "2026-12-27",
@@ -8261,7 +8261,7 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2027-01-04",
     "startTime": "All Day",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10923,7 +10923,7 @@
     "registrationType": "Show & Go",
     "startDate": "2026-12-27",
     "startTime": "3:00 PM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11489,7 +11489,7 @@
     "name": "Winter Trail Trace the Blue Hills - W3TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-24",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-06",
     "registrationType": "Application",
     "startDate": "2026-12-26",
@@ -14631,7 +14631,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-12",
     "startTime": "9:30 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -16195,6 +16195,42 @@
     "timeZone": "US EST",
     "type": "Evening Programs",
     "url": "/s/oc-activity/a5UVX000001NayH2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.67,
+      "lon": -70.84
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-17",
+    "id": "a5UVX000001Nazt2AC",
+    "keywords": "Bay Circuit",
+    "leaders": [
+      "Jess Halvorsen"
+    ],
+    "location": {
+      "city": "Ipswich",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Hike the Bay Circuit Trail in Ipswich",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-16",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-17",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-17",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nazt2AC"
   },
   {
     "audience": "Adults",
@@ -17782,37 +17818,38 @@
     "url": "/s/oc-activity/a5UVX000001NdjF2AS"
   },
   {
-    "chapterId": "0015000001Sg061AAB",
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg06BAAR",
     "coords": {
-      "lat": 42.31,
-      "lon": -73.84
+      "lat": 39.96,
+      "lon": -75.16
     },
     "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2027-06-27",
-    "id": "a5UVX000001Ndph2AC",
-    "keywords": "nomeetup",
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001Ndkr2AC",
+    "keywords": "20s/30s, board game, social",
     "leaders": [
-      "Lisa Najavits"
+      "Jeffrey Cocci"
     ],
     "location": {
-      "city": "Amherst",
+      "city": "Philadelphia",
       "country": "United States",
-      "state": "MA"
+      "state": "PA"
     },
-    "name": "Amherst weekend biking: historic towns, farmlands, quiet country roads (and games!)",
+    "name": "20s/30s Social Day: Take a break from Winter Hiking for some Indoor Fun",
     "program": "Volunteer Led",
     "registration": "open",
-    "registrationType": "Application",
+    "registrationType": "Registration",
     "secondaryType": "Social",
-    "startDate": "2027-06-25",
-    "startTime": "4:00 PM",
+    "startDate": "2027-01-10",
+    "startTime": "12:30 PM",
     "status": "Published",
-    "subType": "Road",
+    "subType": "Local Socials",
     "timeZone": "US EST",
-    "type": "Biking",
-    "url": "/s/oc-activity/a5UVX000001Ndph2AC"
+    "type": "Social",
+    "url": "/s/oc-activity/a5UVX000001Ndkr2AC"
   },
   {
     "audience": "Families",
@@ -18062,37 +18099,6 @@
     "timeZone": "US EST",
     "type": "Social",
     "url": "/s/oc-activity/a5UVX000001NfUv2AK"
-  },
-  {
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.68,
-      "lon": -70.78
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2027-02-20",
-    "id": "a5UVX000001Ngvd2AC",
-    "leaders": [
-      "Brian Connolly"
-    ],
-    "location": {
-      "city": "Ipswich",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Crane Beach and Sand Dunes, Ipswich",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2027-02-20",
-    "startTime": "11:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001Ngvd2AC"
   },
   {
     "chapterId": "0015000001Sg05zAAB",
@@ -18460,10 +18466,42 @@
     "url": "/s/oc-activity/a5UVX000001Nl7J2AS"
   },
   {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.08,
+      "lon": -75.46
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2026-12-30",
+    "id": "a5UVX000001NlX72AK",
+    "leaders": [
+      "Doug Wilson"
+    ],
+    "location": {
+      "city": "Malvern",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Valley Forge Park Trail Maintenance",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Trail Work",
+    "startDate": "2026-12-30",
+    "startTime": "8:30 AM",
+    "status": "Published",
+    "subType": "Trail Work",
+    "timeZone": "US EST",
+    "type": "Trail Work",
+    "url": "/s/oc-activity/a5UVX000001NlX72AK"
+  },
+  {
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
-      "lat": 42.41,
-      "lon": -71.38
+      "lat": 41.69,
+      "lon": -70.62
     },
     "costs": [],
     "difficulty": 3,
@@ -18474,7 +18512,7 @@
       "Sandra Alisch"
     ],
     "location": {
-      "city": "Monument Beach (Bourne)",
+      "city": "Bourne",
       "country": "United States",
       "state": "MA"
     },
@@ -18521,39 +18559,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nlor2AC"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.36,
-      "lon": -74.91
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-25",
-    "id": "a5UVX000001NlvJ2AS",
-    "leaders": [
-      "Annette Sheldon"
-    ],
-    "location": {
-      "city": "Lambertville",
-      "country": "United States",
-      "state": "NJ"
-    },
-    "name": "Rockhopper on a Cold Sunny Holiday",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-25",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NlvJ2AS"
   },
   {
     "chapterId": "0015000001Sg064AAB",
