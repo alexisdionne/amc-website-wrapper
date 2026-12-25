@@ -3523,7 +3523,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-27",
     "startTime": "8:30 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6880,7 +6880,7 @@
     "registrationType": "Application",
     "startDate": "2027-03-27",
     "startTime": "8:30 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Wilderness First Aid",
     "timeZone": "US EST",
     "type": "Wilderness First Aid",
@@ -13017,38 +13017,6 @@
     "url": "/s/oc-activity/a5UVX000001NV2X2AW"
   },
   {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg060AAB",
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-26",
-    "id": "a5UVX000001NV5l2AG",
-    "keywords": "CARR",
-    "leaders": [
-      "Andrew Papalegis"
-    ],
-    "location": {
-      "city": "ellsworth",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "LET’S EXPLORE CARR MOUNTAIN!",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-25",
-    "registration": "open",
-    "registrationOpenDate": "2026-12-09",
-    "registrationType": "Application",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-26",
-    "startTime": "8:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NV5l2AG"
-  },
-  {
     "chapterId": "0015000001Sg069AAB",
     "coords": {
       "lat": 42.26,
@@ -13075,7 +13043,7 @@
     "secondaryType": "Trail Work",
     "startDate": "2027-06-10",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18359,7 +18327,7 @@
     "registrationType": "Show & Go",
     "startDate": "2026-12-26",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18561,6 +18529,39 @@
     "url": "/s/oc-activity/a5UVX000001Nlor2AC"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.36,
+      "lon": -74.91
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2026-12-25",
+    "id": "a5UVX000001NlvJ2AS",
+    "leaders": [
+      "Annette Sheldon"
+    ],
+    "location": {
+      "city": "Lambertville",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "Rockhopper on a Cold Sunny Holiday",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2026-12-25",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NlvJ2AS"
+  },
+  {
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 41.24,
@@ -18592,5 +18593,68 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nm8D2AS"
+  },
+  {
+    "audience": "20’s & 30’s;Adults",
+    "chapterId": "0015000001Sg05xAAB",
+    "coords": {
+      "lat": 42.47,
+      "lon": -72.6
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-01-08",
+    "id": "a5UVX000001Nmcr2AC",
+    "leaders": [
+      "Hew Hart"
+    ],
+    "location": {
+      "city": "Deerfield",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "(20s/30s/40s) Friday Sunrise from Mt. Sugarloaf",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-08",
+    "startTime": "6:15 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nmcr2AC"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.15,
+      "lon": -74.11
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2026-12-29",
+    "id": "a5UVX000001Nmhh2AC",
+    "leaders": [
+      "Anastasia Tavarez"
+    ],
+    "location": {
+      "city": "Montebello",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Kakiat to Pine Meadow Lake Hike 9 miles (Strenuous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2026-12-29",
+    "startTime": "8:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nmhh2AC"
   }
 ]
