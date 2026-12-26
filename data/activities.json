@@ -3517,7 +3517,7 @@
     "name": "Chocorua via Champney Falls",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-25",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-30",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -3963,7 +3963,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-08",
     "startTime": "12:00 PM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7154,7 +7154,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-26",
     "startTime": "All Day",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -9362,7 +9362,7 @@
     "name": "Thursday Hike at F Gilbert State Forest",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-04",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-26",
     "registrationType": "Application",
     "startDate": "2027-01-07",
@@ -11488,8 +11488,8 @@
     },
     "name": "Winter Trail Trace the Blue Hills - W3TT",
     "program": "Volunteer Led",
-    "registerByDate": "2026-12-24",
-    "registration": "closed",
+    "registerByDate": "2026-12-26",
+    "registration": "open",
     "registrationOpenDate": "2026-12-06",
     "registrationType": "Application",
     "startDate": "2026-12-26",
@@ -11866,7 +11866,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-26",
     "startTime": "11:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Local Walks",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -14415,39 +14415,6 @@
     "url": "/s/oc-activity/a5UVX000001NYLN2A4"
   },
   {
-    "chapterId": "0015000001Sg064AAB",
-    "coords": {
-      "lat": 41.43,
-      "lon": -73.97
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-25",
-    "id": "a5UVX000001NYMz2AO",
-    "keywords": "Hiking",
-    "leaders": [
-      "Hank Zupnick"
-    ],
-    "location": {
-      "city": "Cold Spring",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Bull Hill Full Loop + Optional Undercliff Trail (Moderate)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-25",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NYMz2AO"
-  },
-  {
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
       "lat": 42.19,
@@ -14534,7 +14501,7 @@
     "name": "The Pike Glades",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-08",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-26",
     "registrationType": "Registration",
     "secondaryType": "Skiing",
@@ -15629,40 +15596,6 @@
     "timeZone": "US EST",
     "type": "Skiing",
     "url": "/s/oc-activity/a5UVX000001Na0b2AC"
-  },
-  {
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 44.68,
-      "lon": -72.36
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2027-01-31",
-    "id": "a5UVX000001NaGj2AK",
-    "keywords": "AMC Boston Chapter Craftsbury XC - 29-31 January 2027 skiing",
-    "leaders": [
-      "Tomas Kuchta"
-    ],
-    "location": {
-      "city": "Craftsbury",
-      "country": "United States",
-      "state": "VT"
-    },
-    "name": "Boston Ski - Craftsbury Cross Country.  29-31 January 2027",
-    "program": "Volunteer Led",
-    "registerByDate": "2027-01-13",
-    "registration": "open",
-    "registrationOpenDate": "2026-12-23",
-    "registrationType": "Registration",
-    "startDate": "2027-01-29",
-    "startTime": "12:00 PM",
-    "status": "Published",
-    "subType": "Cross Country",
-    "timeZone": "US EST",
-    "type": "Skiing",
-    "url": "/s/oc-activity/a5UVX000001NaGj2AK"
   },
   {
     "audience": "20’s & 30’s;55+;Adults;Educators;Families",
@@ -17272,7 +17205,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "(20s/30s/40s) Weekly Winter Social - Board Game Night! Highlights",
+    "name": "(20s/30s/40s) Weekly Winter Social - Board Game Night!",
     "program": "Volunteer Led",
     "registration": "open",
     "registrationType": "Registration",
@@ -17280,9 +17213,9 @@
     "startDate": "2027-01-07",
     "startTime": "6:00 PM",
     "status": "Published",
-    "subType": "Hiking",
+    "subType": "Local Socials",
     "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
+    "type": "Social",
     "url": "/s/oc-activity/a5UVX000001Ncs12AC"
   },
   {
@@ -17440,7 +17373,8 @@
     },
     "name": "Ramapo Reservation (Vigorous)",
     "program": "Volunteer Led",
-    "registration": "open",
+    "registerByDate": "2026-12-25",
+    "registration": "closed",
     "registrationType": "Registration",
     "startDate": "2026-12-26",
     "startTime": "9:00 AM",
@@ -17480,39 +17414,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NdGD2A0"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg061AAB",
-    "coords": {
-      "lat": 42.44,
-      "lon": -71.09
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-26",
-    "id": "a5UVX000001NdHp2AK",
-    "leaders": [
-      "Thurman Smith"
-    ],
-    "location": {
-      "city": "Medford",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Explore the High Reservoir Section of the Fells",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-26",
-    "startTime": "1:30 PM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NdHp2AK"
   },
   {
     "chapterId": "0015000001Sg064AAB",
@@ -18529,39 +18430,6 @@
     "url": "/s/oc-activity/a5UVX000001Nlor2AC"
   },
   {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06BAAR",
-    "coords": {
-      "lat": 40.36,
-      "lon": -74.91
-    },
-    "costs": [],
-    "difficulty": 5,
-    "difficultyLabel": "5 - Vigorous",
-    "endDate": "2026-12-25",
-    "id": "a5UVX000001NlvJ2AS",
-    "leaders": [
-      "Annette Sheldon"
-    ],
-    "location": {
-      "city": "Lambertville",
-      "country": "United States",
-      "state": "NJ"
-    },
-    "name": "Rockhopper on a Cold Sunny Holiday",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-25",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NlvJ2AS"
-  },
-  {
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 41.24,
@@ -18593,6 +18461,176 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nm8D2AS"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.31,
+      "lon": -71.59
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-07",
+    "id": "a5UVX000001NmUn2AK",
+    "leaders": [
+      "Joe Massery"
+    ],
+    "location": {
+      "city": "Northborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Hike the Boroughs - Boroughs Loop Trail (BLT5)",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-05",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-25",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing;Nature Walks",
+    "startDate": "2027-01-07",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NmUn2AK"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.33,
+      "lon": -71.61
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-10",
+    "id": "a5UVX000001NmWP2A0",
+    "leaders": [
+      "Joe Massery"
+    ],
+    "location": {
+      "city": "Northborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Hike the Boroughs - Boroughs Loop Trail (BLT6)",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-08",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-25",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing;Nature Walks",
+    "startDate": "2027-01-10",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NmWP2A0"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.35,
+      "lon": -71.67
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-17",
+    "id": "a5UVX000001NmY12AK",
+    "leaders": [
+      "Joe Massery"
+    ],
+    "location": {
+      "city": "Northborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Hike the Boroughs - Mt Pisgah, Northboro (P1)",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-15",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-25",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing;Nature Walks",
+    "startDate": "2027-01-17",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NmY12AK"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.38,
+      "lon": -71.5
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-02-11",
+    "id": "a5UVX000001NmZd2AK",
+    "leaders": [
+      "Joe Massery"
+    ],
+    "location": {
+      "city": "Hudson",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Hike the Boroughs - Boroughs Loop Trail (BLT1)",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-09",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-25",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing;Nature Walks",
+    "startDate": "2027-02-11",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NmZd2AK"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.26,
+      "lon": -71.65
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-02-13",
+    "id": "a5UVX000001NmbF2AS",
+    "leaders": [
+      "Joe Massery"
+    ],
+    "location": {
+      "city": "Westborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Hike the Boroughs - Westboro Charm Bracelet (WCB1)",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-11",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-25",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing;Nature Walks",
+    "startDate": "2027-02-13",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NmbF2AS"
   },
   {
     "audience": "20’s & 30’s;Adults",
@@ -18656,5 +18694,38 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nmhh2AC"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg05xAAB",
+    "coords": {
+      "lat": 42.68,
+      "lon": -72.34
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-02",
+    "id": "a5UVX000001Nmkv2AC",
+    "leaders": [
+      "Ethan Guertin"
+    ],
+    "location": {
+      "city": "Warwick",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "(20s/30s/40s) Mt. Grace",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-02",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nmkv2AC"
   }
 ]
