@@ -6216,7 +6216,7 @@
     "name": "Winter Hike of Mt. Tecumseh",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-26",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-26",
     "registrationType": "Application",
     "startDate": "2027-01-30",
@@ -10609,7 +10609,7 @@
     "endDate": "2026-12-30",
     "id": "a5UVX000001NNPx2AO",
     "leaders": [
-      "Geoffrey Kaiser"
+      "Jerry Mullin"
     ],
     "location": {
       "city": "Gorham",
@@ -10623,7 +10623,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2026-12-30",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11392,7 +11392,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-02",
     "startTime": "9:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11489,7 +11489,7 @@
     "name": "Winter Trail Trace the Blue Hills - W3TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-26",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-06",
     "registrationType": "Application",
     "startDate": "2026-12-26",
@@ -17721,6 +17721,41 @@
     "url": "/s/oc-activity/a5UVX000001Ndkr2AC"
   },
   {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.31,
+      "lon": -73.84
+    },
+    "costs": [
+      200
+    ],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-06-27",
+    "id": "a5UVX000001Ndph2AC",
+    "keywords": "nomeetup",
+    "leaders": [
+      "Lisa Najavits"
+    ],
+    "location": {
+      "city": "Amherst",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Amherst weekend biking: historic towns, farmlands, quiet country roads (and games!)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Social",
+    "startDate": "2027-06-25",
+    "startTime": "4:00 PM",
+    "status": "Published",
+    "subType": "Road",
+    "timeZone": "US EST",
+    "type": "Biking",
+    "url": "/s/oc-activity/a5UVX000001Ndph2AC"
+  },
+  {
     "audience": "Families",
     "chapterId": "0015000001Sg05zAAB",
     "coords": {
@@ -18228,7 +18263,7 @@
     "registrationType": "Show & Go",
     "startDate": "2026-12-26",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18727,5 +18762,38 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nmkv2AC"
+  },
+  {
+    "audience": "20’s & 30’s;55+;Adults;BIPOC;Educators;Families;LGBTQ+;Teens;Women+",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 41.03,
+      "lon": -75
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-02",
+    "id": "a5UVX000001NmzR2AS",
+    "keywords": "Mohican/Raccoon",
+    "leaders": [
+      "Thomas Barwick"
+    ],
+    "location": {
+      "city": "Blairstown",
+      "country": "United States",
+      "state": "NJ"
+    },
+    "name": "Raccoon Ridge 5.5 mile out and back",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-02",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NmzR2AS"
   }
 ]
