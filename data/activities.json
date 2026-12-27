@@ -3825,7 +3825,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-09",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4571,7 +4571,7 @@
     "registrationType": "Registration",
     "startDate": "2027-01-30",
     "startTime": "9:00 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Cross Country",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -11119,7 +11119,7 @@
     "name": "SEM Tuesday Regular Winter Hiking Series in the Blue Hills #2",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-27",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-09",
     "registrationType": "Application",
     "startDate": "2026-12-29",
@@ -11559,7 +11559,7 @@
     "name": "Boston Ski--Nordic Day at Bretton Woods",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-26",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-27",
     "registrationType": "Registration",
     "startDate": "2027-01-30",
@@ -11838,6 +11838,38 @@
     "url": "/s/oc-activity/a5UVX000001NSSr2AO"
   },
   {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 42.2,
+      "lon": -73.1
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-01-09",
+    "id": "a5UVX000001NSUT2A4",
+    "leaders": [
+      "Conrad Ward"
+    ],
+    "location": {
+      "city": "Otis",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "20s/30s Otis Ridge Night Ski!",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-09",
+    "startTime": "3:30 PM",
+    "status": "Published",
+    "subType": "Alpine/Lift Service",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001NSUT2A4"
+  },
+  {
     "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
@@ -11994,7 +12026,7 @@
     "registrationType": "Registration",
     "startDate": "2027-01-02",
     "startTime": "2:30 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Backpacking",
     "timeZone": "US EST",
     "type": "Backpacking",
@@ -15957,7 +15989,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-03",
     "startTime": "8:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -17020,6 +17052,40 @@
     "url": "/s/oc-activity/a5UVX000001Nd1h2AC"
   },
   {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg066AAB",
+    "coords": {
+      "lat": 42.45,
+      "lon": -71.88
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-01-09",
+    "id": "a5UVX000001Nd3J2AS",
+    "keywords": "skiing, snowboarding",
+    "leaders": [
+      "Lauren Buchholz"
+    ],
+    "location": {
+      "city": "Princeton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "20s & 30s Wachusett Ski & Snowboard Trip",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Skiing",
+    "startDate": "2027-01-09",
+    "startTime": "8:00 AM",
+    "status": "Published",
+    "subType": "Alpine/Lift Service",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001Nd3J2AS"
+  },
+  {
     "chapterId": "0015000001Sg06BAAR",
     "coords": {
       "lat": 40.57,
@@ -17904,7 +17970,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-27",
     "startTime": "12:45 PM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Local Walks",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18753,5 +18819,144 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NnPF2A0"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.31,
+      "lon": -71.58
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-15",
+    "id": "a5UVX000001NnU52AK",
+    "keywords": "morning fitness sunrise",
+    "leaders": [
+      "Patricia Lambert"
+    ],
+    "location": {
+      "city": "Westborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-13",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-28",
+    "registrationType": "Application",
+    "secondaryType": "Biking",
+    "startDate": "2027-01-15",
+    "startTime": "5:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NnU52AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.31,
+      "lon": -71.58
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-22",
+    "id": "a5UVX000001NnVh2AK",
+    "keywords": "morning fitness sunrise",
+    "leaders": [
+      "Patricia Lambert"
+    ],
+    "location": {
+      "city": "Westborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-20",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-28",
+    "registrationType": "Application",
+    "secondaryType": "Biking",
+    "startDate": "2027-01-22",
+    "startTime": "5:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NnVh2AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.31,
+      "lon": -71.58
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-29",
+    "id": "a5UVX000001NnXJ2A0",
+    "keywords": "morning fitness sunrise",
+    "leaders": [
+      "Patricia Lambert"
+    ],
+    "location": {
+      "city": "Westborough",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-27",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-28",
+    "registrationType": "Application",
+    "secondaryType": "Biking",
+    "startDate": "2027-01-29",
+    "startTime": "5:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NnXJ2A0"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-13",
+    "id": "a5UVX000001Nngz2AC",
+    "leaders": [
+      "Lawrence Petrone"
+    ],
+    "location": {
+      "city": "Wrentham",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Volunteers Needed: Help Clear Downed Trees at Wrentham State Forest in January",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-11",
+    "registration": "not-yet",
+    "registrationOpenDate": "2026-12-28",
+    "registrationType": "Registration",
+    "secondaryType": "Trail Work",
+    "startDate": "2027-01-13",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Trail Work",
+    "timeZone": "US EST",
+    "type": "Trail Work",
+    "url": "/s/oc-activity/a5UVX000001Nngz2AC"
   }
 ]
