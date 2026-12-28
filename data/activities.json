@@ -3495,38 +3495,6 @@
     "url": "/s/oc-activity/a5UVX000001KgDp2AK"
   },
   {
-    "chapterId": "0015000001Sg069AAB",
-    "coords": {
-      "lat": 42.25,
-      "lon": -71.82
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2027-03-03",
-    "id": "a5UVX000001Knwr2AC",
-    "leaders": [
-      "Cynthia Pratt"
-    ],
-    "location": {
-      "city": "Worcester",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Volunteer Opportunity: Help Table at Events!",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Conservation;Nature & Arts;Volunteer Opportunities;Evening Programs",
-    "startDate": "2026-10-15",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "All Volunteer Opportunities",
-    "timeZone": "US EST",
-    "type": "Volunteer Opportunities",
-    "url": "/s/oc-activity/a5UVX000001Knwr2AC"
-  },
-  {
     "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
@@ -3795,6 +3763,33 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001LMmX2AW"
+  },
+  {
+    "chapterId": "001UN00000bpnMdYAI",
+    "costs": [],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-01-12",
+    "id": "a5UVX000001LOy12AG",
+    "keywords": "Conservation Environment Climate Policy Advocacy Protect Preserve",
+    "leaders": [
+      "Scott Redfern"
+    ],
+    "location": {
+      "country": "United States"
+    },
+    "name": "Clubwide Conservation Community 2027 Kickoff",
+    "program": "Staff Activities",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Conservation;Social;Volunteer Opportunities;Evening Programs",
+    "startDate": "2027-01-12",
+    "startTime": "7:00 PM",
+    "status": "Published",
+    "subType": "Conservation",
+    "timeZone": "US EST",
+    "type": "Conservation",
+    "url": "/s/oc-activity/a5UVX000001LOy12AG"
   },
   {
     "chapterId": "0015000001Sg069AAB",
@@ -8667,44 +8662,11 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2027-01-12",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NGl32AG"
-  },
-  {
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 41.56,
-      "lon": -70.5
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2027-01-16",
-    "id": "a5UVX000001NGoH2AW",
-    "keywords": "Cape Hikes",
-    "leaders": [
-      "Kenric Anderberg"
-    ],
-    "location": {
-      "city": "Mashpee",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Cape Hike - Dead Neck Peninsula, Mashpee",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2027-01-16",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NGoH2AW"
   },
   {
     "chapterId": "0015000001Sg060AAB",
@@ -10790,7 +10752,7 @@
     "secondaryType": "Skiing;Snowshoeing",
     "startDate": "2027-01-07",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Backpacking",
     "timeZone": "US EST",
     "type": "Backpacking",
@@ -10991,7 +10953,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-16",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11921,7 +11883,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-02",
     "startTime": "9:30 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -13576,7 +13538,7 @@
     "registrationType": "Registration",
     "startDate": "2026-12-29",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -14768,7 +14730,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-16",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15059,7 +15021,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-08",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15722,7 +15684,7 @@
     "registrationType": "Application",
     "startDate": "2027-02-05",
     "startTime": "6:00 PM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -17834,7 +17796,9 @@
     },
     "name": "SEM Tuesday Regular  Winter Hiking Series in the Blue Hills #6",
     "program": "Volunteer Led",
-    "registration": "open",
+    "registerByDate": "2027-01-24",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-06",
     "registrationType": "Application",
     "startDate": "2027-01-26",
     "startTime": "10:00 AM",
@@ -18100,7 +18064,8 @@
     },
     "name": "Kakiat to Pine Meadow Lake Hike 9 miles (Strenuous)",
     "program": "Volunteer Led",
-    "registration": "open",
+    "registerByDate": "2026-12-28",
+    "registration": "closed",
     "registrationType": "Registration",
     "startDate": "2026-12-29",
     "startTime": "8:45 AM",
@@ -18260,7 +18225,7 @@
     "secondaryType": "Climbing & Mountaineering",
     "startDate": "2027-01-11",
     "startTime": "6:00 PM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Meetings",
     "timeZone": "US EST",
     "type": "Social",
@@ -18391,7 +18356,7 @@
     "name": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-06",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-28",
     "registrationType": "Application",
     "secondaryType": "Biking",
@@ -18433,6 +18398,41 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NnFZ2A0"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 43.71,
+      "lon": -71.29
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-15",
+    "id": "a5UVX000001NnHB2A0",
+    "keywords": "52 WAV, hike, Friday",
+    "leaders": [
+      "Katherine Sullivan"
+    ],
+    "location": {
+      "city": "Tuftonboro",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Mount Shaw, highest peak in the Ossipee Range (52 WAV)",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-13",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-03",
+    "registrationType": "Application",
+    "startDate": "2027-01-15",
+    "startTime": "8:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NnHB2A0"
   },
   {
     "audience": "Adults",
@@ -18519,7 +18519,7 @@
     "name": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-13",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-28",
     "registrationType": "Application",
     "secondaryType": "Biking",
@@ -18555,7 +18555,7 @@
     "name": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-20",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-28",
     "registrationType": "Application",
     "secondaryType": "Biking",
@@ -18591,7 +18591,7 @@
     "name": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-27",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-28",
     "registrationType": "Application",
     "secondaryType": "Biking",
@@ -18602,6 +18602,38 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NnXJ2A0"
+  },
+  {
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.84,
+      "lon": -72.79
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-18",
+    "id": "a5UVX000001NnYv2AK",
+    "leaders": [
+      "Lisa Nabulsi"
+    ],
+    "location": {
+      "city": "Bloomfield",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Talcott Mtn, Simsbury, CT (B2B)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-18",
+    "startTime": "9:15 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NnYv2AK"
   },
   {
     "chapterId": "0015000001Sg066AAB",
@@ -18691,7 +18723,7 @@
     "name": "Volunteers Needed: Help Clear Downed Trees at Wrentham State Forest in January",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-11",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-28",
     "registrationType": "Registration",
     "secondaryType": "Trail Work",
@@ -18916,5 +18948,386 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NnvV2AS"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.24,
+      "lon": -71.1
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-13",
+    "id": "a5UVX000001Nnx72AC",
+    "keywords": "Winter Trail Trace 4-Hour Series",
+    "leaders": [
+      "William Doherty"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Winter Trail Trace the Blue Hills - W4TT",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Volunteer Opportunities",
+    "startDate": "2027-01-13",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nnx72AC"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.24,
+      "lon": -71.1
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-16",
+    "id": "a5UVX000001Nnyj2AC",
+    "keywords": "Winter Trail Trace 4-Hour Series",
+    "leaders": [
+      "William Doherty"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Winter Trail Trace the Blue Hills - W4TT",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Volunteer Opportunities",
+    "startDate": "2027-01-16",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nnyj2AC"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.48,
+      "lon": -71.11
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-01-21",
+    "id": "a5UVX000001NoBd2AK",
+    "leaders": [
+      "PIerpaolo Polverari"
+    ],
+    "location": {
+      "city": "Stoneham",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "[BCMC] GYM NIGHT @CRG STONEHAM",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Climbing & Mountaineering",
+    "startDate": "2027-01-21",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NoBd2AK"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.48,
+      "lon": -71.11
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-02-18",
+    "id": "a5UVX000001NoDF2A0",
+    "leaders": [
+      "PIerpaolo Polverari"
+    ],
+    "location": {
+      "city": "Stoneham",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "[BCMC] GYM NIGHT @CRG STONEHAM",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Climbing & Mountaineering",
+    "startDate": "2027-02-18",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NoDF2A0"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.48,
+      "lon": -71.11
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-03-18",
+    "id": "a5UVX000001NoEr2AK",
+    "leaders": [
+      "PIerpaolo Polverari"
+    ],
+    "location": {
+      "city": "Stoneham",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "[BCMC] GYM NIGHT @CRG STONEHAM",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Climbing & Mountaineering",
+    "startDate": "2027-03-18",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NoEr2AK"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.48,
+      "lon": -71.11
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-04-15",
+    "id": "a5UVX000001NoI52AK",
+    "leaders": [
+      "PIerpaolo Polverari"
+    ],
+    "location": {
+      "city": "Stoneham",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "[BCMC] GYM NIGHT @CRG STONEHAM",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Climbing & Mountaineering",
+    "startDate": "2027-04-15",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NoI52AK"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.48,
+      "lon": -71.11
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-05-20",
+    "id": "a5UVX000001NoJh2AK",
+    "leaders": [
+      "PIerpaolo Polverari"
+    ],
+    "location": {
+      "city": "Stoneham",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "[BCMC] GYM NIGHT @CRG STONEHAM",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Climbing & Mountaineering",
+    "startDate": "2027-05-20",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NoJh2AK"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.48,
+      "lon": -71.11
+    },
+    "costs": [],
+    "difficulty": 2,
+    "difficultyLabel": "2 - Relaxed",
+    "endDate": "2027-06-17",
+    "id": "a5UVX000001NoLJ2A0",
+    "leaders": [
+      "PIerpaolo Polverari"
+    ],
+    "location": {
+      "city": "Stoneham",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "[BCMC] GYM NIGHT @CRG STONEHAM",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Climbing & Mountaineering",
+    "startDate": "2027-06-17",
+    "startTime": "6:00 PM",
+    "status": "Published",
+    "subType": "Gym",
+    "timeZone": "US EST",
+    "type": "Climbing & Mountaineering",
+    "url": "/s/oc-activity/a5UVX000001NoLJ2A0"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-16",
+    "id": "a5UVX000001Nod32AC",
+    "keywords": "Waumbek NH48",
+    "leaders": [
+      "Beata LeLacheur"
+    ],
+    "location": {
+      "country": "United States"
+    },
+    "name": "Mt Waumbek (NH48) and Mt Star King (52WAV)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-16",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nod32AC"
+  },
+  {
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 41.62,
+      "lon": -70.62
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-16",
+    "id": "a5UVX000001Nomj2AC",
+    "keywords": "Cape Hikes",
+    "leaders": [
+      "Kenric Anderberg"
+    ],
+    "location": {
+      "city": "Falmouth",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Cape Hikes Boure Farm, Falmouth",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-16",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nomj2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.9,
+      "lon": -72.7
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-02-16",
+    "id": "a5UVX000001NorZ2AS",
+    "leaders": [
+      "Ken Evitts"
+    ],
+    "location": {
+      "city": "Windsor",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Hike Northwest Park",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-02-16",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NorZ2AS"
+  },
+  {
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.77,
+      "lon": -72.48
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-14",
+    "id": "a5UVX000001NotB2AS",
+    "leaders": [
+      "Ken Evitts"
+    ],
+    "location": {
+      "city": "Manchester",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Hike Case Mountain",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-14",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NotB2AS"
   }
 ]
