@@ -4429,7 +4429,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing",
     "startDate": "2027-01-09",
     "startTime": "7:30 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4852,7 +4852,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-16",
     "startTime": "All Day",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -6974,7 +6974,7 @@
     "name": "Thursday Morning Series Hike at Moose Hill Farm",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-28",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-08",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -7242,39 +7242,6 @@
     "costs": [],
     "difficulty": 1,
     "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-28",
-    "id": "a5UVX000001N9rd2AC",
-    "keywords": "game, trivia, Guest, speaker, talk, nature, free, public, presentation, lecture, education, educational, naturalist, nature talk, evening program, programming, evening, science, volunteer naturalist, Highland, Highland Center, white mountains",
-    "leaders": [
-      "AMC Naturalist"
-    ],
-    "location": {
-      "city": "Carroll",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Evening Program: Treeline Trivia",
-    "program": "Naturalist Program",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Nature & Arts",
-    "startDate": "2026-12-28",
-    "startTime": "7:30 PM",
-    "status": "Published",
-    "subType": "Evening Programs",
-    "timeZone": "US EST",
-    "type": "Evening Programs",
-    "url": "/s/oc-activity/a5UVX000001N9rd2AC"
-  },
-  {
-    "chapterId": "001VX00000utYFKYA2",
-    "coords": {
-      "lat": 44.22,
-      "lon": -71.41
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
     "endDate": "2026-12-29",
     "id": "a5UVX000001N9ur2AC",
     "keywords": "Guest, speaker, talk, nature, free, public, presentation, lecture, education, educational, naturalist, nature talk, evening program, programming, evening, science, volunteer naturalist, Highland, Highland Center, white mountains",
@@ -7298,39 +7265,6 @@
     "timeZone": "US EST",
     "type": "Evening Programs",
     "url": "/s/oc-activity/a5UVX000001N9ur2AC"
-  },
-  {
-    "chapterId": "001VX00000utYFKYA2",
-    "coords": {
-      "lat": 44.26,
-      "lon": -71.25
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-28",
-    "id": "a5UVX000001NAMH2A4",
-    "keywords": "yoga, free, public, programming, Pinkham, Pinkham Notch, white mountains",
-    "leaders": [
-      "AMC Naturalist"
-    ],
-    "location": {
-      "city": "Gorham",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Yoga",
-    "program": "Naturalist Program",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Nature & Arts",
-    "startDate": "2026-12-28",
-    "startTime": "4:00 PM",
-    "status": "Published",
-    "subType": "Yoga",
-    "timeZone": "US EST",
-    "type": "Yoga",
-    "url": "/s/oc-activity/a5UVX000001NAMH2A4"
   },
   {
     "chapterId": "001VX00000utYFKYA2",
@@ -7506,39 +7440,6 @@
     "costs": [],
     "difficulty": 1,
     "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-28",
-    "id": "a5UVX000001NAZB2A4",
-    "keywords": "bingo, game, flowers, alpine, Guest, speaker, talk, nature, free, public, presentation, lecture, education, educational, naturalist, nature talk, evening program, programming, evening, science, volunteer naturalist, Pinkham, Pinkham Notch, white mountains",
-    "leaders": [
-      "AMC Naturalist"
-    ],
-    "location": {
-      "city": "Gorham",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Evening Program: Flower and Fauna Bingo",
-    "program": "Naturalist Program",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Nature & Arts",
-    "startDate": "2026-12-28",
-    "startTime": "7:30 PM",
-    "status": "Published",
-    "subType": "Evening Programs",
-    "timeZone": "US EST",
-    "type": "Evening Programs",
-    "url": "/s/oc-activity/a5UVX000001NAZB2A4"
-  },
-  {
-    "chapterId": "001VX00000utYFKYA2",
-    "coords": {
-      "lat": 44.26,
-      "lon": -71.25
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
     "endDate": "2026-12-29",
     "id": "a5UVX000001NAan2AG",
     "keywords": "jeopardy, game, hut, huts, Guest, speaker, talk, nature, free, public, presentation, lecture, education, educational, naturalist, nature talk, evening program, programming, evening, science, volunteer naturalist, Pinkham, Pinkham Notch, white mountains",
@@ -7595,39 +7496,6 @@
     "timeZone": "US EST",
     "type": "Evening Programs",
     "url": "/s/oc-activity/a5UVX000001NAcP2AW"
-  },
-  {
-    "chapterId": "001VX00000utYFKYA2",
-    "coords": {
-      "lat": 44.22,
-      "lon": -71.41
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-28",
-    "id": "a5UVX000001NAfd2AG",
-    "keywords": "yoga, free, public, programming, Highland, Highland Center, white mountains",
-    "leaders": [
-      "AMC Naturalist"
-    ],
-    "location": {
-      "city": "Carroll",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Morning Yoga",
-    "program": "Naturalist Program",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Nature & Arts",
-    "startDate": "2026-12-28",
-    "startTime": "8:00 AM",
-    "status": "Published",
-    "subType": "Yoga",
-    "timeZone": "US EST",
-    "type": "Yoga",
-    "url": "/s/oc-activity/a5UVX000001NAfd2AG"
   },
   {
     "chapterId": "001VX00000utYFKYA2",
@@ -7758,7 +7626,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-10",
     "startTime": "All Day",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -7852,7 +7720,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-03",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11019,7 +10887,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-02",
     "startTime": "9:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11431,6 +11299,37 @@
     "url": "/s/oc-activity/a5UVX000001NRuz2AG"
   },
   {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.14,
+      "lon": -73.91
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-02-24",
+    "id": "a5UVX000001NS1R2AW",
+    "leaders": [
+      "Anastasia Tavarez"
+    ],
+    "location": {
+      "city": "Valley Cottage",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Hook Mountain Out-and-Back! 7.93 miles (Vigorous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-02-24",
+    "startTime": "8:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NS1R2AW"
+  },
+  {
     "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
@@ -11624,7 +11523,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-05",
     "startTime": "9:45 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11883,7 +11782,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-02",
     "startTime": "9:30 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12115,39 +12014,6 @@
     "timeZone": "US EST",
     "type": "Skiing",
     "url": "/s/oc-activity/a5UVX000001NTiH2AW"
-  },
-  {
-    "chapterId": "0015000001Sg060AAB",
-    "coords": {
-      "lat": 43.43,
-      "lon": -72.06
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2027-01-02",
-    "id": "a5UVX000001NTn72AG",
-    "leaders": [
-      "Amber Porter"
-    ],
-    "location": {
-      "city": "Dorchester",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Green Woodlands All Levels Nordic Ski",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-30",
-    "registration": "open",
-    "registrationOpenDate": "2026-12-19",
-    "registrationType": "Registration",
-    "startDate": "2027-01-02",
-    "startTime": "9:00 AM",
-    "status": "Published",
-    "subType": "Cross Country",
-    "timeZone": "US EST",
-    "type": "Skiing",
-    "url": "/s/oc-activity/a5UVX000001NTn72AG"
   },
   {
     "chapterId": "0015000001Sg060AAB",
@@ -13512,37 +13378,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NXXN2A4"
-  },
-  {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg061AAB",
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-29",
-    "id": "a5UVX000001NXYz2AO",
-    "keywords": "Crane Pond Wildlife Management Area, Massachusetts Department of Fish and Wildlife",
-    "leaders": [
-      "Richard Lombard"
-    ],
-    "location": {
-      "city": "Groveland",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "LET'S HIKE CRANE POND WILDLIFE MANAGEMENT AREA/GROVELAND-WEST NEWBURY MA",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-28",
-    "registration": "open",
-    "registrationOpenDate": "2026-12-21",
-    "registrationType": "Registration",
-    "startDate": "2026-12-29",
-    "startTime": "10:00 AM",
-    "status": "Waitlist",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NXYz2AO"
   },
   {
     "chapterId": "0015000001Sg06BAAR",
@@ -17305,7 +17140,7 @@
     "name": "W3TT - Winter Trail Trace the Blue Hills 3 hour hike",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-28",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-23",
     "registrationType": "Application",
     "startDate": "2026-12-30",
@@ -19329,5 +19164,99 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NotB2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.92,
+      "lon": -73.37
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-09",
+    "id": "a5UVX000001Np4T2AS",
+    "leaders": [
+      "Claire Rusowicz"
+    ],
+    "location": {
+      "country": "United States"
+    },
+    "name": "Hike the CT AT: Water St. (Falls Village) to Rt. 44 (Salisbury,)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Backpacking",
+    "startDate": "2027-01-09",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Np4T2AS"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.36,
+      "lon": -71.07
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-17",
+    "id": "a5UVX000001Np652AC",
+    "leaders": [
+      "Jason Bui"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "20s and 30s Charles River Walk",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-17",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Np652AC"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.3,
+      "lon": -74.02
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-01",
+    "id": "a5UVX000001Np9J2AS",
+    "keywords": "hiking, vigerous",
+    "leaders": [
+      "Rolande Hodel"
+    ],
+    "location": {
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Bear Mt. From Exit 19 via SBM @ 9 AM (Vigorous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-01",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Np9J2AS"
   }
 ]
