@@ -2590,7 +2590,7 @@
     "secondaryType": "Skiing",
     "startDate": "2026-12-30",
     "startTime": "All Day",
-    "status": "Full",
+    "status": "Published",
     "subType": "Cross Country",
     "timeZone": "US EST",
     "type": "Skiing",
@@ -3758,7 +3758,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-09",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -4336,6 +4336,41 @@
     "timeZone": "US EST",
     "type": "Outdoor Leadership Training",
     "url": "/s/oc-activity/a5UVX000001M4nZ2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.84,
+      "lon": -72.11
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-01",
+    "id": "a5UVX000001M64b2AC",
+    "keywords": "WHP",
+    "leaders": [
+      "Stephen Duly"
+    ],
+    "location": {
+      "city": "Jaffrey",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "WHP: New Year's Day on Mount Monadnock",
+    "program": "Volunteer Led",
+    "registerByDate": "2026-12-29",
+    "registration": "closed",
+    "registrationOpenDate": "2026-11-29",
+    "registrationType": "Application",
+    "startDate": "2027-01-01",
+    "startTime": "All Day",
+    "status": "Waitlist",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001M64b2AC"
   },
   {
     "audience": "Adults",
@@ -6534,7 +6569,7 @@
     "name": "January JAM",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-23",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-30",
     "registrationType": "Application",
     "startDate": "2027-01-30",
@@ -7454,7 +7489,7 @@
     "name": "WHP: Mt. Waumbek and Starr King",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-30",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-11-29",
     "registrationType": "Application",
     "startDate": "2027-01-03",
@@ -11319,7 +11354,7 @@
     "name": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #5",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-17",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-30",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -12294,7 +12329,7 @@
     "name": "Boston Ski- 20s and 30s Day Ski Trip To Loon",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-22",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-30",
     "registrationType": "Application",
     "startDate": "2027-01-23",
@@ -12940,7 +12975,7 @@
     "name": "SEM Tuesday Regular  Winter Hiking Series in the Blue Hills #5",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-17",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-30",
     "registrationType": "Application",
     "startDate": "2027-01-19",
@@ -13407,7 +13442,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-04",
     "startTime": "9:45 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15034,7 +15069,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-17",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -19468,5 +19503,199 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NqWn2AK"
+  },
+  {
+    "audience": "20’s & 30’s",
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.68,
+      "lon": -75.5
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-02-13",
+    "id": "a5UVX000001NqdF2AS",
+    "leaders": [
+      "Carly Pfaff"
+    ],
+    "location": {
+      "city": "Coplay",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "20s/30s 5.2-mile History Walk at the Ironton Rail Trail",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-02-13",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NqdF2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.04,
+      "lon": -70.67
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-14",
+    "id": "a5UVX000001Nqer2AC",
+    "leaders": [
+      "Susan Davis"
+    ],
+    "location": {
+      "city": "Duxbury",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Thursday Morning Hike at North Hill Marsh in Duxbury",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-14",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nqer2AC"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.64,
+      "lon": -71.21
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-01",
+    "id": "a5UVX000001Nqi52AC",
+    "keywords": "Andover, AMC, hike, Haggetts Pond",
+    "leaders": [
+      "Robin Doyle"
+    ],
+    "location": {
+      "city": "Andover",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Haggetts Pond, Andover",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-01",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nqi52AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.53,
+      "lon": -71.53
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-02",
+    "id": "a5UVX000001Nqjh2AC",
+    "keywords": "Littleton, AMC, hike, Oak Hill",
+    "leaders": [
+      "Marc Hurwitz"
+    ],
+    "location": {
+      "city": "Littleton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Oak Hill, Littleton",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-02",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nqjh2AC"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 40.76,
+      "lon": -73.99
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-03",
+    "id": "a5UVX000001Nqmv2AC",
+    "keywords": "T2T NYGrowth public transit public transportation",
+    "leaders": [
+      "Chloe Baumann"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "TRANSIT TO TRAILS: New York City to Harriman State Park at Reeves Meadow (Moderate)",
+    "program": "Staff Activities",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-03",
+    "startTime": "9:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nqmv2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg05xAAB",
+    "coords": {
+      "lat": 42.42,
+      "lon": -72.51
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-19",
+    "id": "a5UVX000001NqoX2AS",
+    "leaders": [
+      "Joyce Samet"
+    ],
+    "location": {
+      "city": "Amherst",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Robert Frost Trial Sections 10-11`",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-19",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NqoX2AS"
   }
 ]
