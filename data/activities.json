@@ -2179,7 +2179,7 @@
     "secondaryType": "Adventure Travel",
     "startDate": "2027-06-11",
     "startTime": "5:00 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Adventure Travel",
     "timeZone": "US EST",
     "type": "Adventure Travel",
@@ -5480,7 +5480,7 @@
     "secondaryType": "Biking",
     "startDate": "2027-09-11",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Adventure Travel",
     "timeZone": "US EST",
     "type": "Adventure Travel",
@@ -7789,6 +7789,39 @@
     "url": "/s/oc-activity/a5UVX000001NEJR2A4"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.27,
+      "lon": -71.35
+    },
+    "costs": [],
+    "difficulty": 6,
+    "difficultyLabel": "6 - Strenuous",
+    "endDate": "2027-03-20",
+    "id": "a5UVX000001NEWL2A4",
+    "leaders": [
+      "Robert Mackin"
+    ],
+    "location": {
+      "city": "Mount WASHINGTON",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Mt Jefferson in Winter",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-03-20",
+    "startTime": "7:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NEWL2A4"
+  },
+  {
     "chapterId": "0015000001Sg064AAB",
     "coords": {
       "lat": 44.22,
@@ -9445,7 +9478,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-01",
     "startTime": "6:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10282,7 +10315,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-16",
     "startTime": "8:00 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10810,7 +10843,7 @@
       "country": "United States",
       "state": "MA"
     },
-    "name": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #3",
+    "name": "SEM Tuesday Regular Winter Hiking Series in the Blue Hills #3",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-03",
     "registration": "open",
@@ -12205,13 +12238,13 @@
       "country": "United States",
       "state": "NY"
     },
-    "name": "Hike:  Celebrate New Years in Harriman's Times Square from Lake Tiorati 9:15 (Vigorous)",
+    "name": "Hike:  Celebrate New Years in Harriman's Times Square from Lake Tiorati 9:30 (Moderate)",
     "program": "Volunteer Led",
     "registration": "open",
     "registrationType": "Registration",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-06",
-    "startTime": "9:15 AM",
+    "startTime": "9:30 AM",
     "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
@@ -12732,12 +12765,12 @@
     "name": "Trilogy and Friends Trail Loop at Willard Brook State Forest",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-31",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-14",
     "registrationType": "Registration",
     "startDate": "2027-01-02",
     "startTime": "9:30 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -13798,7 +13831,7 @@
     "secondaryType": "Backpacking",
     "startDate": "2027-01-16",
     "startTime": "11:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -16824,7 +16857,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running;Snowshoeing;Nature Walks",
     "startDate": "2027-01-17",
     "startTime": "9:30 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -19093,7 +19126,7 @@
     "registrationType": "Show & Go",
     "startDate": "2027-01-02",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -19282,7 +19315,7 @@
     "name": "Full Moon Hike at Borderland State Park",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-18",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2026-12-31",
     "registrationType": "Registration",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -19293,5 +19326,329 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nqzp2AC"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.1
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-09",
+    "id": "a5UVX000001Nr7t2AC",
+    "leaders": [
+      "Bob Vogel"
+    ],
+    "location": {
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "W3TT - Winter Trail Trace the Blue Hills 3 hour hike",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-07",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-30",
+    "registrationType": "Registration",
+    "startDate": "2027-01-09",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nr7t2AC"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.08,
+      "lon": -75.46
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-06",
+    "id": "a5UVX000001NrHZ2A0",
+    "leaders": [
+      "Doug Wilson"
+    ],
+    "location": {
+      "city": "Malvern",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Valley Forge Park Trail Maintenance",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Trail Work",
+    "startDate": "2027-01-06",
+    "startTime": "8:30 AM",
+    "status": "Published",
+    "subType": "Trail Work",
+    "timeZone": "US EST",
+    "type": "Trail Work",
+    "url": "/s/oc-activity/a5UVX000001NrHZ2A0"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.34,
+      "lon": -75.17
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-04",
+    "id": "a5UVX000001NrJB2A0",
+    "keywords": "fit for free hiking easy",
+    "leaders": [
+      "Marcia Telthorster"
+    ],
+    "location": {
+      "city": "Fountainville",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Fit for Free 1, 2 or 3 mile hike, pick your distance Peace Valley Park Doylestown PA",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-04",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrJB2A0"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.31,
+      "lon": -75.19
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-11",
+    "id": "a5UVX000001NrKn2AK",
+    "keywords": "Hiking fit for free Doylestown",
+    "leaders": [
+      "Marcia Telthorster"
+    ],
+    "location": {
+      "city": "New Britain",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Fit for Free Covered Bridge New Britain",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-11",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrKn2AK"
+  },
+  {
+    "chapterId": "0015000001Sg06BAAR",
+    "coords": {
+      "lat": 40.32,
+      "lon": -75.12
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-18",
+    "id": "a5UVX000001NrO12AK",
+    "keywords": "Hike easy fitness",
+    "leaders": [
+      "Marcia Telthorster"
+    ],
+    "location": {
+      "city": "Doylestown",
+      "country": "United States",
+      "state": "PA"
+    },
+    "name": "Fit for Free Fonthill Castle Doylestown Hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-18",
+    "startTime": "2:30 PM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrO12AK"
+  },
+  {
+    "chapterId": "0015000001Sg060AAB",
+    "coords": {
+      "lat": 44.5,
+      "lon": -71.41
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-15",
+    "id": "a5UVX000001NrPd2AK",
+    "leaders": [
+      "Robert Ricard"
+    ],
+    "location": {
+      "city": "Kilkenny",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Mount Cabot Hike (NH48W)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-15",
+    "startTime": "All Day",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrPd2AK"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.79,
+      "lon": -72.45
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-03",
+    "id": "a5UVX000001NrRF2A0",
+    "leaders": [
+      "Patrick Kennedy"
+    ],
+    "location": {
+      "city": "Bolton",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Hop River Trail, Manchester/Vernon/Bolton (B3D)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-03",
+    "startTime": "8:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrRF2A0"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 41.3,
+      "lon": -74.03
+    },
+    "costs": [],
+    "difficulty": 5,
+    "difficultyLabel": "5 - Vigorous",
+    "endDate": "2027-01-05",
+    "id": "a5UVX000001NrUT2A0",
+    "leaders": [
+      "Anastasia Tavarez"
+    ],
+    "location": {
+      "city": "Woodbury",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Two Mountains, One Epic Adventure! Bear to West Mountain – 9 Miles (Vigorous)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-05",
+    "startTime": "8:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrUT2A0"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 42.27,
+      "lon": -71.85
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-02-21",
+    "id": "a5UVX000001NrW52AK",
+    "keywords": "hiking hike explore ramble forest",
+    "leaders": [
+      "Walt Yarbrough"
+    ],
+    "location": {
+      "city": "Worcester",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Winter Ramble down Tetasset Ridge to Deed Rock (and back)",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-19",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-01",
+    "registrationType": "Application",
+    "secondaryType": "Nature Walks",
+    "startDate": "2027-02-21",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrW52AK"
+  },
+  {
+    "chapterId": "0015000001Sg06DAAR",
+    "coords": {
+      "lat": 42.21,
+      "lon": -71.1
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-28",
+    "id": "a5UVX000001Nrav2AC",
+    "leaders": [
+      "Leonard Ulbricht"
+    ],
+    "location": {
+      "city": "Milton",
+      "country": "United States",
+      "state": "MA"
+    },
+    "name": "Thursday Hike: Blue Hills White Triangle trail",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Application",
+    "startDate": "2027-01-28",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nrav2AC"
   }
 ]
