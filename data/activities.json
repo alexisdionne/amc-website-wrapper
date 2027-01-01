@@ -3982,6 +3982,40 @@
     "url": "/s/oc-activity/a5UVX000001M6Xd2AK"
   },
   {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.95,
+      "lon": -71.5
+    },
+    "costs": [
+      25
+    ],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-30",
+    "id": "a5UVX000001M6nl2AC",
+    "keywords": "nordic skiing, cross-country skiing, workshop, lessons",
+    "leaders": [
+      "Michael Barry"
+    ],
+    "location": {
+      "city": "Waterville Valley",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Boston Ski 2027 First Day on XC Skis Workshop at Waterville Valley, NH",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-30",
+    "startTime": "9:00 AM",
+    "status": "Full",
+    "subType": "Cross Country",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001M6nl2AC"
+  },
+  {
     "chapterId": "0015000001Sg060AAB",
     "coords": {
       "lat": 42.7,
@@ -6254,7 +6288,7 @@
     "name": "Wilderness First Aid",
     "program": "Volunteer Led",
     "registerByDate": "2027-04-16",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2027-01-01",
     "registrationType": "Application",
     "startDate": "2027-04-24",
@@ -6803,7 +6837,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-01",
     "startTime": "10:00 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Ice",
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
@@ -6933,7 +6967,7 @@
     "name": "Mount Hale via old Fire warden's route",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-01",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-04",
     "registrationType": "Application",
     "secondaryType": "Snowshoeing",
@@ -8472,7 +8506,7 @@
     "name": "Backpack: Ironstone (rev 11.0)",
     "program": "Volunteer Led",
     "registerByDate": "2027-03-12",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2027-01-01",
     "registrationType": "Application",
     "secondaryType": "Backpacking",
@@ -8969,7 +9003,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-01",
     "startTime": "6:00 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10443,7 +10477,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-05",
     "startTime": "9:45 AM",
-    "status": "Full",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -10702,7 +10736,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-02",
     "startTime": "9:30 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11162,7 +11196,7 @@
     "registrationType": "Show & Go",
     "startDate": "2027-01-01",
     "startTime": "11:30 AM",
-    "status": "Full",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12650,7 +12684,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-12",
     "startTime": "9:30 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -13586,6 +13620,42 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NZxN2AW"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 44.68,
+      "lon": -72.36
+    },
+    "costs": [
+      260
+    ],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-31",
+    "id": "a5UVX000001NaGj2AK",
+    "keywords": "AMC Boston Chapter Craftsbury XC - 29-31 January 2027 skiing",
+    "leaders": [
+      "Tomas Kuchta"
+    ],
+    "location": {
+      "city": "Craftsbury",
+      "country": "United States",
+      "state": "VT"
+    },
+    "name": "Boston Ski - Craftsbury Cross Country.  29-31 January 2027",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-13",
+    "registration": "open",
+    "registrationOpenDate": "2026-12-23",
+    "registrationType": "Registration",
+    "startDate": "2027-01-29",
+    "startTime": "12:00 PM",
+    "status": "Published",
+    "subType": "Cross Country",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001NaGj2AK"
   },
   {
     "audience": "20’s & 30’s;55+;Adults;Educators;Families",
@@ -14654,7 +14724,7 @@
     "secondaryType": "Backpacking",
     "startDate": "2027-01-09",
     "startTime": "12:00 PM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -15498,6 +15568,43 @@
     "url": "/s/oc-activity/a5UVX000001Ndg12AC"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 42.88,
+      "lon": -73.08
+    },
+    "costs": [
+      230
+    ],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-03-07",
+    "id": "a5UVX000001Ndhd2AC",
+    "keywords": "Nordic skiing, cross country skiing",
+    "leaders": [
+      "David Loutzenheiser"
+    ],
+    "location": {
+      "city": "Woodford",
+      "country": "United States",
+      "state": "VT"
+    },
+    "name": "Boston Ski - Southern VT Nordic Weekend",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-02-15",
+    "registration": "not-yet",
+    "registrationOpenDate": "2027-01-12",
+    "registrationType": "Application",
+    "startDate": "2027-03-05",
+    "startTime": "3:00 PM",
+    "status": "Published",
+    "subType": "Cross Country",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001Ndhd2AC"
+  },
+  {
     "chapterId": "0015000001Sg05zAAB",
     "coords": {
       "lat": 41.45,
@@ -15714,7 +15821,7 @@
     "registrationType": "Show & Go",
     "startDate": "2027-02-06",
     "startTime": "11:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -16416,7 +16523,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-02",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -17574,7 +17681,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-16",
     "startTime": "All Day",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -17732,7 +17839,7 @@
     "secondaryType": "Backpacking",
     "startDate": "2027-01-09",
     "startTime": "9:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18027,6 +18134,40 @@
     "url": "/s/oc-activity/a5UVX000001Npqr2AC"
   },
   {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.95,
+      "lon": -71.5
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-02-06",
+    "id": "a5UVX000001NpsT2AS",
+    "keywords": "Cross Country Skiing, Nordic Skiing",
+    "leaders": [
+      "Linda Haines"
+    ],
+    "location": {
+      "city": "Waterville Valley",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Boston Ski--Waterville Valley Classic XC Skiing",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Skiing",
+    "startDate": "2027-02-06",
+    "startTime": "9:30 AM",
+    "status": "Published",
+    "subType": "Cross Country",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001NpsT2AS"
+  },
+  {
     "chapterId": "0015000001Sg05zAAB",
     "coords": {
       "lat": 41.3,
@@ -18056,6 +18197,39 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Npu52AC"
+  },
+  {
+    "chapterId": "0015000001Sg061AAB",
+    "coords": {
+      "lat": 43.77,
+      "lon": -71.68
+    },
+    "costs": [
+      5
+    ],
+    "difficulty": 1,
+    "difficultyLabel": "1 - Accessible",
+    "endDate": "2027-02-06",
+    "id": "a5UVX000001NpxJ2AS",
+    "leaders": [
+      "Stephen Baker"
+    ],
+    "location": {
+      "city": "Plymouth",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "Boston Ski-Apres Ski & Ride - Social",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-02-06",
+    "startTime": "4:00 PM",
+    "status": "Published",
+    "subType": "Local Socials",
+    "timeZone": "US EST",
+    "type": "Social",
+    "url": "/s/oc-activity/a5UVX000001NpxJ2AS"
   },
   {
     "chapterId": "0015000001Sg05zAAB",
@@ -18519,7 +18693,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-01",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Published",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -18552,7 +18726,7 @@
     "registrationType": "Show & Go",
     "startDate": "2027-01-02",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -19108,5 +19282,104 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NrcX2AS"
+  },
+  {
+    "chapterId": "0015000001Sg064AAB",
+    "coords": {
+      "lat": 44.29,
+      "lon": -73.99
+    },
+    "costs": [],
+    "difficulty": 3,
+    "difficultyLabel": "3 - Easy",
+    "endDate": "2027-01-06",
+    "id": "a5UVX000001Nrkb2AC",
+    "keywords": "XC skiing",
+    "leaders": [
+      "Richard Cerruto"
+    ],
+    "location": {
+      "city": "Lake Placid",
+      "country": "United States",
+      "state": "NY"
+    },
+    "name": "Joint ADK-AMC Quick Response Weekend Cross Country Ski Outing to the Adirondacks High Peaks - January 3-6, 2027",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "startDate": "2027-01-03",
+    "startTime": "5:00 PM",
+    "status": "Published",
+    "subType": "Cross Country",
+    "timeZone": "US EST",
+    "type": "Skiing",
+    "url": "/s/oc-activity/a5UVX000001Nrkb2AC"
+  },
+  {
+    "chapterId": "0015000001Sg069AAB",
+    "coords": {
+      "lat": 44.1,
+      "lon": -71.68
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-15",
+    "id": "a5UVX000001NrmD2AS",
+    "keywords": "52 WAV",
+    "leaders": [
+      "Beata LeLacheur"
+    ],
+    "location": {
+      "city": "Lincoln",
+      "country": "United States",
+      "state": "NH"
+    },
+    "name": "52 WAV WINTER SERIES: Mt Pemigewasset",
+    "program": "Volunteer Led",
+    "registerByDate": "2027-01-13",
+    "registration": "open",
+    "registrationType": "Application",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-15",
+    "startTime": "10:30 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrmD2AS"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.56,
+      "lon": -72.76
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-12",
+    "id": "a5UVX000001Nrnp2AC",
+    "leaders": [
+      "Colleen Doshna"
+    ],
+    "location": {
+      "city": "Meriden",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "Lamentation Mtn Loop - Winter Wonder Blue-Blazed Challenge hike",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Registration",
+    "secondaryType": "Hiking, Local Walks, & Trail Running",
+    "startDate": "2027-01-12",
+    "startTime": "10:00 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001Nrnp2AC"
   }
 ]
