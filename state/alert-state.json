@@ -1,13 +1,5 @@
 {
   "activities": {
-    "a5UUN000000kpE12AI": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
-    "a5UUN000000l4wD2AQ": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
     "a5UUN000001MHfx2AG": {
       "seenAt": "2026-08-30T23:17:59.057Z",
       "status": "Waitlist"
@@ -35,14 +27,6 @@
     "a5UUN000002512L2AQ": {
       "seenAt": "2026-12-23T04:55:55.785Z",
       "status": "Full"
-    },
-    "a5UUN0000027pSr2AI": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
-    "a5UUN0000028jej2AA": {
-      "seenAt": "2026-11-14T05:07:39.625Z",
-      "status": "Published"
     },
     "a5UUN000002B4bp2AC": {
       "seenAt": "2026-11-25T07:11:06.405Z",
@@ -88,28 +72,12 @@
       "seenAt": "2026-08-30T23:17:59.057Z",
       "status": "Waitlist"
     },
-    "a5UVX00000109lt2AA": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
     "a5UVX0000010dDh2AI": {
       "seenAt": "2026-11-22T19:05:35.766Z",
       "status": "Published"
     },
-    "a5UVX0000011KfF2AU": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
-    "a5UVX0000011cdl2AA": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
     "a5UVX0000012EMT2A2": {
       "seenAt": "2026-12-14T03:21:09.481Z",
-      "status": "Published"
-    },
-    "a5UVX0000013SOz2AM": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
       "status": "Published"
     },
     "a5UVX0000013w5J2AQ": {
@@ -135,10 +103,6 @@
     "a5UVX0000016ulJ2AQ": {
       "seenAt": "2026-08-30T23:17:59.057Z",
       "status": "Waitlist"
-    },
-    "a5UVX0000016wrx2AA": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
     },
     "a5UVX0000016yIf2AI": {
       "seenAt": "2026-12-04T13:05:48.661Z",
@@ -192,15 +156,7 @@
       "seenAt": "2026-08-30T23:17:59.057Z",
       "status": "Full"
     },
-    "a5UVX0000019Hib2AE": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
     "a5UVX0000019J1F2AU": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
-    },
-    "a5UVX0000019OH32AM": {
       "seenAt": "2026-08-30T23:17:59.057Z",
       "status": "Published"
     },
@@ -279,10 +235,6 @@
     "a5UVX000001D0b72AC": {
       "seenAt": "2026-08-30T23:17:59.057Z",
       "status": "Waitlist"
-    },
-    "a5UVX000001D7Kr2AK": {
-      "seenAt": "2026-08-30T23:17:59.057Z",
-      "status": "Published"
     },
     "a5UVX000001D8FJ2A0": {
       "seenAt": "2026-08-30T23:17:59.057Z",
@@ -452,10 +404,6 @@
       "seenAt": "2026-10-13T18:56:00.096Z",
       "status": "Published"
     },
-    "a5UVX000001L7cD2AS": {
-      "seenAt": "2026-10-19T18:23:27.156Z",
-      "status": "Published"
-    },
     "a5UVX000001LMZd2AO": {
       "seenAt": "2026-11-02T04:39:59.230Z",
       "status": "Published"
@@ -503,10 +451,6 @@
     "a5UVX000001LpQL2A0": {
       "seenAt": "2026-11-19T06:05:54.445Z",
       "status": "Full"
-    },
-    "a5UVX000001Lq4f2AC": {
-      "seenAt": "2026-10-22T03:29:09.850Z",
-      "status": "Published"
     },
     "a5UVX000001LwRp2AK": {
       "seenAt": "2026-10-23T03:34:05.246Z",
@@ -828,10 +772,6 @@
       "seenAt": "2026-12-14T03:21:09.481Z",
       "status": "Published"
     },
-    "a5UVX000001N8cD2AS": {
-      "seenAt": "2026-12-31T05:11:01.952Z",
-      "status": "Published"
-    },
     "a5UVX000001N8p72AC": {
       "seenAt": "2026-11-10T06:06:03.349Z",
       "status": "Published"
@@ -873,8 +813,8 @@
       "status": "Published"
     },
     "a5UVX000001NAvl2AG": {
-      "seenAt": "2026-11-12T05:55:43.446Z",
-      "status": "Published"
+      "seenAt": "2027-01-01T05:34:54.169Z",
+      "status": "Full"
     },
     "a5UVX000001NB5R2AW": {
       "seenAt": "2026-12-29T06:02:15.994Z",
@@ -936,10 +876,6 @@
       "seenAt": "2026-12-17T04:47:35.663Z",
       "status": "Waitlist"
     },
-    "a5UVX000001NEJR2A4": {
-      "seenAt": "2026-11-16T21:40:36.914Z",
-      "status": "Published"
-    },
     "a5UVX000001NEWL2A4": {
       "seenAt": "2026-12-31T19:32:56.544Z",
       "status": "Published"
@@ -977,8 +913,8 @@
       "status": "Published"
     },
     "a5UVX000001NGl32AG": {
-      "seenAt": "2026-12-28T22:00:14.272Z",
-      "status": "Waitlist"
+      "seenAt": "2027-01-01T05:34:54.169Z",
+      "status": "Full"
     },
     "a5UVX000001NGrV2AW": {
       "seenAt": "2026-11-19T19:59:48.082Z",
@@ -1025,10 +961,6 @@
       "status": "Published"
     },
     "a5UVX000001NJJ72AO": {
-      "seenAt": "2026-11-23T05:57:29.783Z",
-      "status": "Published"
-    },
-    "a5UVX000001NJML2A4": {
       "seenAt": "2026-11-23T05:57:29.783Z",
       "status": "Published"
     },
@@ -1317,8 +1249,8 @@
       "status": "Published"
     },
     "a5UVX000001NSe92AG": {
-      "seenAt": "2026-12-29T06:02:15.994Z",
-      "status": "Waitlist"
+      "seenAt": "2027-01-01T05:34:54.169Z",
+      "status": "Full"
     },
     "a5UVX000001NSfl2AG": {
       "seenAt": "2026-12-07T06:28:43.893Z",
@@ -1405,8 +1337,8 @@
       "status": "Published"
     },
     "a5UVX000001NUOD2A4": {
-      "seenAt": "2026-12-09T09:54:22.545Z",
-      "status": "Published"
+      "seenAt": "2027-01-01T05:34:54.169Z",
+      "status": "Full"
     },
     "a5UVX000001NUPp2AO": {
       "seenAt": "2026-12-09T09:54:22.545Z",
@@ -1494,10 +1426,6 @@
     },
     "a5UVX000001NWwH2AW": {
       "seenAt": "2026-12-13T03:57:53.082Z",
-      "status": "Published"
-    },
-    "a5UVX000001NX2j2AG": {
-      "seenAt": "2026-12-14T03:21:09.481Z",
       "status": "Published"
     },
     "a5UVX000001NX5x2AG": {
@@ -1662,10 +1590,6 @@
     },
     "a5UVX000001NZFp2AO": {
       "seenAt": "2026-12-17T17:41:20.034Z",
-      "status": "Published"
-    },
-    "a5UVX000001NZJ32AO": {
-      "seenAt": "2026-12-16T05:36:51.310Z",
       "status": "Published"
     },
     "a5UVX000001NZKf2AO": {
@@ -2321,8 +2245,8 @@
       "status": "Published"
     },
     "a5UVX000001Nqi52AC": {
-      "seenAt": "2026-12-30T19:05:32.884Z",
-      "status": "Published"
+      "seenAt": "2027-01-01T05:34:54.169Z",
+      "status": "Waitlist"
     },
     "a5UVX000001Nqjh2AC": {
       "seenAt": "2026-12-31T19:32:56.544Z",
@@ -2391,6 +2315,10 @@
     "a5UVX000001Nrav2AC": {
       "seenAt": "2026-12-31T19:32:56.544Z",
       "status": "Published"
+    },
+    "a5UVX000001NrcX2AS": {
+      "seenAt": "2027-01-01T05:34:54.169Z",
+      "status": "Published"
     }
   },
   "version": 1,
@@ -2446,10 +2374,6 @@
       }
     },
     "633d5761": {
-      "a5UVX0000019Hib2AE": {
-        "kind": "new",
-        "notifiedAt": "2026-08-30T23:40:25.373Z"
-      },
       "a5UVX0000019vPt2AI": {
         "kind": "new",
         "notifiedAt": "2026-08-30T23:40:25.373Z"
@@ -2502,10 +2426,6 @@
         "kind": "new",
         "notifiedAt": "2026-11-19T06:05:54.445Z"
       },
-      "a5UVX000001NJML2A4": {
-        "kind": "new",
-        "notifiedAt": "2026-11-23T05:57:29.783Z"
-      },
       "a5UVX000001NLWD2A4": {
         "kind": "new",
         "notifiedAt": "2026-11-25T07:11:06.405Z"
@@ -2554,17 +2474,9 @@
         "kind": "new",
         "notifiedAt": "2026-12-14T03:21:09.481Z"
       },
-      "a5UVX000001NX2j2AG": {
-        "kind": "new",
-        "notifiedAt": "2026-12-14T03:21:09.481Z"
-      },
       "a5UVX000001NXPJ2A4": {
         "kind": "new",
         "notifiedAt": "2026-12-14T03:21:09.481Z"
-      },
-      "a5UVX000001NZJ32AO": {
-        "kind": "new",
-        "notifiedAt": "2026-12-16T05:36:51.310Z"
       },
       "a5UVX000001NdUj2AK": {
         "kind": "new",
@@ -2604,10 +2516,6 @@
       }
     },
     "b65b2954": {
-      "a5UUN0000027pSr2AI": {
-        "kind": "new",
-        "notifiedAt": "2026-08-30T23:40:25.373Z"
-      },
       "a5UVX000000zVtJ2AU": {
         "kind": "reopened",
         "notifiedAt": "2026-11-05T19:33:13.674Z"

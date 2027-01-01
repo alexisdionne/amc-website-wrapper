@@ -1,68 +1,5 @@
 [
   {
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 41.99,
-      "lon": -70.98
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UUN000000kpE12AI",
-    "keywords": "Volunteer Opportunities",
-    "leaders": [
-      "Jeannine Audet"
-    ],
-    "location": {
-      "city": "Bridgewater",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Nominating Committee Vice Chair Southeastern Massachusetts Chapter",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-02-09",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "All Volunteer Opportunities",
-    "timeZone": "US EST",
-    "type": "Volunteer Opportunities",
-    "url": "/s/oc-activity/a5UUN000000kpE12AI"
-  },
-  {
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 42.08,
-      "lon": -71.02
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UUN000000l4wD2AQ",
-    "leaders": [
-      "Jeannine Audet"
-    ],
-    "location": {
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Community Engagement Committee Chair- Southeastern Mass Chapter",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Volunteer Opportunities",
-    "startDate": "2026-02-18",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "All Volunteer Opportunities",
-    "timeZone": "US EST",
-    "type": "Volunteer Opportunities",
-    "url": "/s/oc-activity/a5UUN000000l4wD2AQ"
-  },
-  {
     "audience": "Adults",
     "chapterId": "0015000001TGzFBAA1",
     "coords": {
@@ -283,61 +220,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UUN000002512L2AQ"
-  },
-  {
-    "audience": "20’s & 30’s",
-    "chapterId": "0015000001Sg05xAAB",
-    "costs": [
-      80
-    ],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UUN0000027pSr2AI",
-    "leaders": [
-      "Hew Hart"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "Western MA 20s/30s Gear Library Purchase",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-12-31",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UUN0000027pSr2AI"
-  },
-  {
-    "chapterId": "0015000001Sg069AAB",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UUN0000028jej2AA",
-    "keywords": "AMC150Events, no-meetup, no-calendar",
-    "leaders": [
-      "Cynthia Pratt"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "AMC 150th Anniversary Challenge-Worcester MA Chapter",
-    "program": "AMC 150",
-    "registration": "closed",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-31",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Local Socials",
-    "timeZone": "US EST",
-    "type": "Social",
-    "url": "/s/oc-activity/a5UUN0000028jej2AA"
   },
   {
     "chapterId": "0015000001Sg06BAAR",
@@ -683,32 +565,6 @@
     "url": "/s/oc-activity/a5UVX00000101Rl2AI"
   },
   {
-    "chapterId": "001UN00000bpnMdYAI",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX00000109lt2AA",
-    "keywords": "AMC150Events, AMC150, AMC 150, AMC 150 Events, iNaturalist, iNaturalist Challenge, Community Science, Citizen Science, patch",
-    "leaders": [
-      "Rachel Goland"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "AMC 150 iNaturalist Challenge",
-    "program": "AMC 150",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-01-01",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Nature & Arts",
-    "timeZone": "US EST",
-    "type": "Nature & Arts",
-    "url": "/s/oc-activity/a5UVX00000109lt2AA"
-  },
-  {
     "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
@@ -744,72 +600,6 @@
     "url": "/s/oc-activity/a5UVX0000010dDh2AI"
   },
   {
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 41.99,
-      "lon": -70.98
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX0000011KfF2AU",
-    "keywords": "volunteer",
-    "leaders": [
-      "Jeannine Audet"
-    ],
-    "location": {
-      "city": "Bridgewater",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Community Engagement Committee Vice Chair- Southeastern MAssachusetts Chapter",
-    "program": "Volunteer Opportunity",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Volunteer Opportunities",
-    "startDate": "2026-02-18",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "All Volunteer Opportunities",
-    "timeZone": "US EST",
-    "type": "Volunteer Opportunities",
-    "url": "/s/oc-activity/a5UVX0000011KfF2AU"
-  },
-  {
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 41.99,
-      "lon": -70.98
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX0000011cdl2AA",
-    "keywords": "volunteer",
-    "leaders": [
-      "Jeannine Audet"
-    ],
-    "location": {
-      "city": "Bridgewater",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Hiking Vice Chair of Local Hikes. and Walks - Southeastern Massachusetts Chapter",
-    "program": "Volunteer Opportunity",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-02-23",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "All Volunteer Opportunities",
-    "timeZone": "US EST",
-    "type": "Volunteer Opportunities",
-    "url": "/s/oc-activity/a5UVX0000011cdl2AA"
-  },
-  {
     "audience": "Adults",
     "chapterId": "0015000001Sg06DAAR",
     "coords": {
@@ -841,33 +631,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX0000012EMT2A2"
-  },
-  {
-    "chapterId": "001UN00000bpnMdYAI",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX0000013SOz2AM",
-    "keywords": "AMC150Events",
-    "leaders": [
-      "Sarah J Nelson"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "AMC 150 Maine Woods VIRTUAL BioBlitz",
-    "program": "AMC 150",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Volunteer Opportunities",
-    "startDate": "2026-03-15",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Conservation",
-    "timeZone": "US EST",
-    "type": "Conservation",
-    "url": "/s/oc-activity/a5UVX0000013SOz2AM"
   },
   {
     "chapterId": "0015000001Sg06BAAR",
@@ -1063,40 +826,6 @@
     "timeZone": "US EST",
     "type": "Adventure Travel",
     "url": "/s/oc-activity/a5UVX0000016ulJ2AQ"
-  },
-  {
-    "chapterId": "0015000001Sg060AAB",
-    "coords": {
-      "lat": 43.21,
-      "lon": -71.54
-    },
-    "costs": [
-      50
-    ],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX0000016wrx2AA",
-    "keywords": "Rental, Equipment, Paddling",
-    "leaders": [
-      "Frank Harrison"
-    ],
-    "location": {
-      "city": "Concord",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Equipment Rental Payment 2026",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-04-25",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Whitewater",
-    "timeZone": "US EST",
-    "type": "Paddling",
-    "url": "/s/oc-activity/a5UVX0000016wrx2AA"
   },
   {
     "chapterId": "0015000001TGzFBAA1",
@@ -1498,32 +1227,6 @@
     "url": "/s/oc-activity/a5UVX0000017PM52AM"
   },
   {
-    "chapterId": "0015000001Sg064AAB",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX0000019Hib2AE",
-    "keywords": "AMC150Events, AMC150, AMC 150, AMC 150 Events, iNaturalist, iNaturalist Challenge, Community Science, Citizen Science, patch",
-    "leaders": [
-      "David Hartree"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "AMC 150 iNaturalist Challenge -ONGOING",
-    "program": "AMC 150",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-01-01",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Conservation",
-    "timeZone": "US EST",
-    "type": "Conservation",
-    "url": "/s/oc-activity/a5UVX0000019Hib2AE"
-  },
-  {
     "audience": "20’s & 30’s",
     "chapterId": "0015000001Sg06BAAR",
     "coords": {
@@ -1555,32 +1258,6 @@
     "timeZone": "US EST",
     "type": "Social",
     "url": "/s/oc-activity/a5UVX0000019J1F2AU"
-  },
-  {
-    "chapterId": "001UN00000bpnMdYAI",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX0000019OH32AM",
-    "keywords": "Citizen Science, Research, iNaturalist",
-    "leaders": [
-      "Madelyn Wood"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "iNaturalist Curator",
-    "program": "Volunteer Opportunity",
-    "registration": "open",
-    "registrationType": "Registration",
-    "startDate": "2026-05-22",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "All Volunteer Opportunities",
-    "timeZone": "US EST",
-    "type": "Volunteer Opportunities",
-    "url": "/s/oc-activity/a5UVX0000019OH32AM"
   },
   {
     "chapterId": "0015000001TGzFBAA1",
@@ -2217,34 +1894,6 @@
     "timeZone": "US EST",
     "type": "Adventure Travel",
     "url": "/s/oc-activity/a5UVX000001D0b72AC"
-  },
-  {
-    "chapterId": "0015000001Sg061AAB",
-    "costs": [
-      200
-    ],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001D7Kr2AK",
-    "leaders": [
-      "David Yang"
-    ],
-    "location": {
-      "country": "United States"
-    },
-    "name": "Boston Paddling Equipment Rental Payment - 2026",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Paddling",
-    "startDate": "2026-01-01",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Whitewater",
-    "timeZone": "US EST",
-    "type": "Paddling",
-    "url": "/s/oc-activity/a5UVX000001D7Kr2AK"
   },
   {
     "audience": "Women+",
@@ -3625,28 +3274,6 @@
     "url": "/s/oc-activity/a5UVX000001L5dd2AC"
   },
   {
-    "chapterId": "001UN00000bpnMdYAI",
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001L7cD2AS",
-    "leaders": [
-      "Amaya Danielle Michael"
-    ],
-    "name": "Volunteer Leadership Support Session",
-    "program": "Staff Activities",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "startDate": "2026-03-01",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "All Volunteer Opportunities",
-    "timeZone": "US EST",
-    "type": "Volunteer Opportunities",
-    "url": "/s/oc-activity/a5UVX000001L7cD2AS"
-  },
-  {
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 42.36,
@@ -4050,39 +3677,6 @@
     "timeZone": "US EST",
     "type": "Skiing",
     "url": "/s/oc-activity/a5UVX000001LpQL2A0"
-  },
-  {
-    "chapterId": "001VX00000utYFKYA2",
-    "coords": {
-      "lat": 44.22,
-      "lon": -71.41
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001Lq4f2AC",
-    "keywords": "geology, Guest, speaker, talk, nature, free, public, presentation, lecture, education, educational, naturalist, nature talk, evening program, programming, evening, science, volunteer naturalist, Highland, Highland Center, white mountains",
-    "leaders": [
-      "AMC Naturalist"
-    ],
-    "location": {
-      "city": "Carroll",
-      "country": "United States",
-      "state": "NH"
-    },
-    "name": "Evening Program: White Mountain Geology",
-    "program": "Naturalist Program",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Nature & Arts",
-    "startDate": "2026-12-31",
-    "startTime": "7:30 PM",
-    "status": "Published",
-    "subType": "Evening Programs",
-    "timeZone": "US EST",
-    "type": "Evening Programs",
-    "url": "/s/oc-activity/a5UVX000001Lq4f2AC"
   },
   {
     "chapterId": "001UN00000KhlIGYAZ",
@@ -5760,7 +5354,7 @@
     "name": "Winter Presidential Traverse Adventure",
     "program": "Volunteer Led",
     "registerByDate": "2027-03-13",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2027-01-01",
     "registrationType": "Application",
     "startDate": "2027-03-13",
@@ -6136,7 +5730,7 @@
     "name": "Mt. Moriah in February",
     "program": "Volunteer Led",
     "registerByDate": "2027-02-05",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2027-01-01",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -6841,41 +6435,6 @@
     "url": "/s/oc-activity/a5UVX000001N7hl2AC"
   },
   {
-    "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 42.13,
-      "lon": -71.21
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001N8cD2AS",
-    "leaders": [
-      "Annemarie McKee"
-    ],
-    "location": {
-      "city": "Sharon",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "Thursday Morning Series Hike at Moose Hill Farm",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-28",
-    "registration": "closed",
-    "registrationOpenDate": "2026-12-08",
-    "registrationType": "Application",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-31",
-    "startTime": "10:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001N8cD2AS"
-  },
-  {
     "chapterId": "0015000001Sg069AAB",
     "coords": {
       "lat": 42.49,
@@ -7244,7 +6803,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-01",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Ice",
     "timeZone": "US EST",
     "type": "Climbing & Mountaineering",
@@ -7754,42 +7313,6 @@
   },
   {
     "audience": "Adults",
-    "chapterId": "0015000001Sg06DAAR",
-    "coords": {
-      "lat": 42.19,
-      "lon": -71.12
-    },
-    "costs": [],
-    "difficulty": 3,
-    "difficultyLabel": "3 - Easy",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001NEJR2A4",
-    "keywords": "Hiking; moderate pace; flat",
-    "leaders": [
-      "Ken Cohen"
-    ],
-    "location": {
-      "city": "Canton",
-      "country": "United States",
-      "state": "MA"
-    },
-    "name": "NEW YEAR'S EVE DAY HIKE - BLUE HILLS WITHOUT THE HILLS!",
-    "program": "Volunteer Led",
-    "registerByDate": "2026-12-29",
-    "registration": "closed",
-    "registrationOpenDate": "2026-12-01",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-31",
-    "startTime": "9:45 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NEJR2A4"
-  },
-  {
-    "audience": "Adults",
     "chapterId": "0015000001Sg061AAB",
     "coords": {
       "lat": 44.27,
@@ -8122,7 +7645,7 @@
     "secondaryType": "Snowshoeing",
     "startDate": "2027-01-12",
     "startTime": "10:00 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -8526,38 +8049,6 @@
     "timeZone": "US EST",
     "type": "Paddling",
     "url": "/s/oc-activity/a5UVX000001NJJ72AO"
-  },
-  {
-    "chapterId": "0015000001Sg064AAB",
-    "coords": {
-      "lat": 40.71,
-      "lon": -74.01
-    },
-    "costs": [],
-    "difficulty": 1,
-    "difficultyLabel": "1 - Accessible",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001NJML2A4",
-    "leaders": [
-      "Anastasia Tavarez"
-    ],
-    "location": {
-      "city": "New York",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Join AMC today and enjoy 50% off membership for a limited time.",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Show & Go",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-11-22",
-    "startTime": "All Day",
-    "status": "Published",
-    "subType": "Local Socials",
-    "timeZone": "US EST",
-    "type": "Social",
-    "url": "/s/oc-activity/a5UVX000001NJML2A4"
   },
   {
     "audience": "Adults",
@@ -10952,7 +10443,7 @@
     "registrationType": "Application",
     "startDate": "2027-01-05",
     "startTime": "9:45 AM",
-    "status": "Waitlist",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -11671,7 +11162,7 @@
     "registrationType": "Show & Go",
     "startDate": "2027-01-01",
     "startTime": "11:30 AM",
-    "status": "Published",
+    "status": "Full",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -12380,38 +11871,6 @@
     "timeZone": "US EST",
     "type": "Social",
     "url": "/s/oc-activity/a5UVX000001NWwH2AW"
-  },
-  {
-    "chapterId": "0015000001Sg064AAB",
-    "coords": {
-      "lat": 41.25,
-      "lon": -73.59
-    },
-    "costs": [],
-    "difficulty": 4,
-    "difficultyLabel": "4 - Moderate",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001NX2j2AG",
-    "leaders": [
-      "Hank Zupnick"
-    ],
-    "location": {
-      "city": "Pound Ridge",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Ward Pound Ridge: Last of '26  4.2 or 8 miles (Moderate)",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Hiking, Local Walks, & Trail Running",
-    "startDate": "2026-12-31",
-    "startTime": "10:00 AM",
-    "status": "Published",
-    "subType": "Hiking",
-    "timeZone": "US EST",
-    "type": "Hiking, Local Walks, & Trail Running",
-    "url": "/s/oc-activity/a5UVX000001NX2j2AG"
   },
   {
     "audience": "20’s & 30’s",
@@ -13221,7 +12680,7 @@
     "name": "Family Hike to Eliot Tower in Blue Hills!",
     "program": "Volunteer Led",
     "registerByDate": "2027-01-15",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2027-01-01",
     "registrationType": "Application",
     "secondaryType": "Hiking, Local Walks, & Trail Running",
@@ -13770,39 +13229,6 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001NZFp2AO"
-  },
-  {
-    "chapterId": "0015000001Sg064AAB",
-    "coords": {
-      "lat": 40.73,
-      "lon": -74
-    },
-    "costs": [],
-    "difficulty": 2,
-    "difficultyLabel": "2 - Relaxed",
-    "endDate": "2026-12-31",
-    "id": "a5UVX000001NZJ32AO",
-    "keywords": "Early New Year's Eve gathering West Village NYC",
-    "leaders": [
-      "Marianne Ansari"
-    ],
-    "location": {
-      "city": "New York",
-      "country": "United States",
-      "state": "NY"
-    },
-    "name": "Edith's Sandwich Counter and NY Festival Singers/Early New Year's Eve NYC",
-    "program": "Volunteer Led",
-    "registration": "open",
-    "registrationType": "Registration",
-    "secondaryType": "Nature & Arts",
-    "startDate": "2026-12-31",
-    "startTime": "5:00 PM",
-    "status": "Published",
-    "subType": "Local Socials",
-    "timeZone": "US EST",
-    "type": "Social",
-    "url": "/s/oc-activity/a5UVX000001NZJ32AO"
   },
   {
     "audience": "Adults",
@@ -15190,7 +14616,7 @@
     "name": "Winter Trail Trace the Blue Hills - W4TT",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-31",
-    "registration": "open",
+    "registration": "closed",
     "registrationType": "Application",
     "secondaryType": "Volunteer Opportunities",
     "startDate": "2027-01-02",
@@ -16444,7 +15870,7 @@
     "name": "W3TT - Winter Trail Trace the Blue Hills 3 hour hike",
     "program": "Volunteer Led",
     "registerByDate": "2026-12-31",
-    "registration": "open",
+    "registration": "closed",
     "registrationOpenDate": "2026-12-26",
     "registrationType": "Application",
     "startDate": "2027-01-02",
@@ -19093,7 +18519,7 @@
     "secondaryType": "Hiking, Local Walks, & Trail Running",
     "startDate": "2027-01-01",
     "startTime": "10:00 AM",
-    "status": "Published",
+    "status": "Waitlist",
     "subType": "Hiking",
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
@@ -19608,7 +19034,7 @@
     "name": "Winter Ramble down Tetasset Ridge to Deed Rock (and back)",
     "program": "Volunteer Led",
     "registerByDate": "2027-02-19",
-    "registration": "not-yet",
+    "registration": "open",
     "registrationOpenDate": "2027-01-01",
     "registrationType": "Application",
     "secondaryType": "Nature Walks",
@@ -19650,5 +19076,37 @@
     "timeZone": "US EST",
     "type": "Hiking, Local Walks, & Trail Running",
     "url": "/s/oc-activity/a5UVX000001Nrav2AC"
+  },
+  {
+    "audience": "Adults",
+    "chapterId": "0015000001Sg05zAAB",
+    "coords": {
+      "lat": 41.94,
+      "lon": -72.79
+    },
+    "costs": [],
+    "difficulty": 4,
+    "difficultyLabel": "4 - Moderate",
+    "endDate": "2027-01-14",
+    "id": "a5UVX000001NrcX2AS",
+    "leaders": [
+      "Phillip Wilsey"
+    ],
+    "location": {
+      "city": "Granby",
+      "country": "United States",
+      "state": "CT"
+    },
+    "name": "McLean Game Refuge, Granby, (B/C3C, Moderate)",
+    "program": "Volunteer Led",
+    "registration": "open",
+    "registrationType": "Show & Go",
+    "startDate": "2027-01-14",
+    "startTime": "9:45 AM",
+    "status": "Published",
+    "subType": "Hiking",
+    "timeZone": "US EST",
+    "type": "Hiking, Local Walks, & Trail Running",
+    "url": "/s/oc-activity/a5UVX000001NrcX2AS"
   }
 ]
